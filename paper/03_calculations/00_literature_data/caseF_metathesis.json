@@ -1,0 +1,709 @@
+{
+ "case": "F",
+ "title": "Ru metathesis, methylidene bimolecular coupling (Fogg/Plenio)",
+ "system": "Ru methylidene RuCl2(L)(=CH2): second-order coupling; ligand (py, dianiline) adducts = reservoirs (transiently stabilised)",
+ "papers": [
+  "Bailey 2018",
+  "Nascimento 2019",
+  "Nascimento 2021",
+  "Makol & Plenio 2026"
+ ],
+ "classification": "Second-order deactivation with ligand-adduct reservoirs; loading-dependent TON (nG(C1): 27,800 at 1 ppm to 6,500 at 50 ppm). Bailey: coupling second-order at 20 mM, but first order at 1 mM (adduct loses ligand first), a change of mechanism with [Ru]. Makol & Plenio vary local [Ru] (mono vs binuclear), not a reservoir: a proxy for the bimolecular-order rule only.",
+ "entries": [
+  {
+   "id": "F01",
+   "symbol": "k_obs(Ru-6, 20 mM)",
+   "value": 0.12,
+   "unit": "M^-1 s^-1",
+   "definition": "second-order decomposition of dianiline adduct Ru-6",
+   "source": "Bailey 2018",
+   "source_file": "Bailey2018_BimolecularCouplingMetathesis.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "concentration (kobs = 0.12 ± 0.02 M−1 s−1, based on two trials).",
+   "conditions": "CD2Cl2, ca. 20 mM; temperature not located in the excerpt read (SI/Exp.)",
+   "uncertainty": "±0.02 (two trials)",
+   "note": "",
+   "convention_note": "Linear in [Ru-6]^-1: slope of 1/[Ru] vs t = k_d2 on the consumption convention (assumed from \"linear dependence on [Ru-6]-1\"; confirm in Fig. S9).",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 813,
+    "pdf_page_of_txt": 11,
+    "ok": true
+   }
+  },
+  {
+   "id": "F02",
+   "symbol": "k_obs(Ru-6, 1 mM)",
+   "value": 0.00019,
+   "unit": "s^-1",
+   "definition": "first-order decomposition at low [Ru]",
+   "source": "Bailey 2018",
+   "source_file": "Bailey2018_BimolecularCouplingMetathesis.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "(kobs = (1.9 ± 0.3) × 10−4 s−1, based on two",
+   "conditions": "CD2Cl2, 1 mM, +10 C",
+   "uncertainty": "±0.3e-4 (two trials)",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 822,
+    "pdf_page_of_txt": 11,
+    "ok": true
+   }
+  },
+  {
+   "id": "F03",
+   "symbol": "dianiline inhibition at 1 mM",
+   "value": "5% -> 21% Ru-6 remaining",
+   "unit": "fraction after 1 h",
+   "definition": "control vs 4 equiv o-dianiline",
+   "source": "Bailey 2018",
+   "source_file": "Bailey2018_BimolecularCouplingMetathesis.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "With 4 equiv of o-dianiline: 21% Ru-6",
+   "conditions": "RT, 1 mM",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 828,
+    "pdf_page_of_txt": 11,
+    "ok": true
+   }
+  },
+  {
+   "id": "F04",
+   "symbol": "k_obs 1-H2IMes",
+   "value": 0.118,
+   "unit": "M^-1 s^-1",
+   "definition": "bimolecular decomposition at -10 C, CDCl3 (Fig. 1 table)",
+   "source": "Nascimento 2021",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "-10 C, CDCl3, average of two trials; read from 300 dpi render",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F05",
+   "symbol": "k_obs 1-C1Ph(I2)",
+   "value": 0.498,
+   "unit": "M^-1 s^-1",
+   "definition": "iodide analogue",
+   "source": "Nascimento 2021",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "-10 C",
+   "uncertainty": null,
+   "note": "Footnote b: 0.444 M^-1 s^-1 in C7D8 (text quote F10).",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F06",
+   "symbol": "k_obs 1-C1Ph",
+   "value": 18.7,
+   "unit": "M^-1 s^-1",
+   "definition": "CAAC C1Ph",
+   "source": "Nascimento 2021",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "-10 C, CDCl3",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F07",
+   "symbol": "k_obs 1-C3Ph",
+   "value": 32.5,
+   "unit": "M^-1 s^-1",
+   "definition": "CAAC C3Ph",
+   "source": "Nascimento 2021",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "-10 C, CDCl3",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F08",
+   "symbol": "k_obs 1-C1Me",
+   "value": 140.0,
+   "unit": "M^-1 s^-1",
+   "definition": "CAAC C1Me",
+   "source": "Nascimento 2021",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "-10 C, CDCl3",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F09",
+   "symbol": "k_obs 1-C2Me",
+   "value": ">140",
+   "unit": "M^-1 s^-1",
+   "definition": "lower limit set by 1-C1Me; too fast to isolate",
+   "source": "Nascimento 2021",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "-10 C",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F10",
+   "symbol": "k_obs 1-C1Ph(I2) in C7D8",
+   "value": 0.444,
+   "unit": "M^-1 s^-1",
+   "definition": "solvent check",
+   "source": "Nascimento 2021",
+   "source_file": "Nascimento2021_BimolecularCouplingCAAC.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "similar rate (0.444 M−1 s−1) was observed in C7D8",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 133,
+    "pdf_page_of_txt": 2,
+    "ok": true
+   }
+  },
+  {
+   "id": "F11",
+   "symbol": "TON nG, 1 ppm",
+   "value": 19300,
+   "unit": "turnovers",
+   "definition": "styrene self-metathesis, 50 C",
+   "source": "Nascimento 2019",
+   "source_file": "Nascimento2019_CAACProductivity.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "(from 19 300 to 19 600)",
+   "conditions": "styrene 0.2 M, C6H6, 50 C, 24 h; 1 ppm = 0.2 uM Ru (SI Table S1)",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 178,
+    "pdf_page_of_txt": 3,
+    "ok": true
+   }
+  },
+  {
+   "id": "F12",
+   "symbol": "TON nG, 50 ppm",
+   "value": 19600,
+   "unit": "turnovers",
+   "definition": "same",
+   "source": "Nascimento 2019",
+   "source_file": "Nascimento2019_CAACProductivity.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "(from 19 300 to 19 600)",
+   "conditions": "50 ppm",
+   "uncertainty": null,
+   "note": "Equals 98% of S0/c0 = 20,000 if ppm is mol/mol of styrene: conversion-capped, the \"slight increase\" is uninformative.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 178,
+    "pdf_page_of_txt": 3,
+    "ok": true
+   }
+  },
+  {
+   "id": "F13",
+   "symbol": "TON nG(C1), 1 ppm",
+   "value": 27800,
+   "unit": "turnovers",
+   "definition": "same",
+   "source": "Nascimento 2019",
+   "source_file": "Nascimento2019_CAACProductivity.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "decline 4-fold (from 27 800 at 1",
+   "conditions": "1 ppm",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 179,
+    "pdf_page_of_txt": 3,
+    "ok": true
+   }
+  },
+  {
+   "id": "F14",
+   "symbol": "TON nG(C1), 50 ppm",
+   "value": 6500,
+   "unit": "turnovers",
+   "definition": "same",
+   "source": "Nascimento 2019",
+   "source_file": "Nascimento2019_CAACProductivity.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "ppm to 6 500 at 50 ppm)",
+   "conditions": "50 ppm",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 180,
+    "pdf_page_of_txt": 3,
+    "ok": true
+   }
+  },
+  {
+   "id": "F15",
+   "symbol": "TON(15M)",
+   "value": 54,
+   "unit": "turnovers",
+   "definition": "ethenolysis of methyl oleate, mononuclear NHC-Ru",
+   "source": "Makol 2026",
+   "source_file": "Makol2026_BimolecularDecompositionRu.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "TON = 54, while its binuclear analogue 15B showed a complete",
+   "conditions": "0.4 mol %, 40 C, cRu 0.4 mM, c(methyl oleate) 0.1 M; 28% conversion",
+   "uncertainty": null,
+   "note": "Nominal loading x conversion gives 70, not 54.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 317,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "F16",
+   "symbol": "TON(15B)",
+   "value": "<1",
+   "unit": "turnovers",
+   "definition": "binuclear analogue",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "as F15, Fig. 2a",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F17",
+   "symbol": "TON(18M)",
+   "value": 70,
+   "unit": "turnovers",
+   "definition": "backbone-linked NHC mono",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "0.6 mol %, 40 C, cRu 0.4 mM, c 0.067 M, Fig. 2b; conv. ca. 42%",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F18",
+   "symbol": "TON(18B)",
+   "value": 7,
+   "unit": "turnovers",
+   "definition": "binuclear",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "as F17",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F19",
+   "symbol": "TON(7M)",
+   "value": 237,
+   "unit": "turnovers",
+   "definition": "Et-CAAC mono",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "0.4 mol %, 50 C, cRu 0.4 mM, c 0.1 M, Fig. 2c; conv. ca. 90%",
+   "uncertainty": null,
+   "note": "95% of cap: conversion-capped, not usable as TON infinity.",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F20",
+   "symbol": "TON(7Bc)",
+   "value": 122,
+   "unit": "turnovers",
+   "definition": "binuclear C12 linker, cRu 31 mM",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "as F19; conv. ca. 42%",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F21",
+   "symbol": "TON(7Bb)",
+   "value": 85,
+   "unit": "turnovers",
+   "definition": "binuclear C10 linker, cRu 40 mM",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "as F19; conv. ca. 33%",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F22",
+   "symbol": "TON(7Ba)",
+   "value": 50,
+   "unit": "turnovers",
+   "definition": "binuclear C8 linker, cRu 53 mM",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "as F19; conv. ca. 18%",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F23",
+   "symbol": "TON(8M)",
+   "value": 97,
+   "unit": "turnovers",
+   "definition": "iPr-CAAC mono",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "0.6 mol %, 50 C, cRu 0.4 mM, c 0.067 M, Fig. 2d; conv. ca. 67%",
+   "uncertainty": null,
+   "note": "58% of cap: above the 50% rule.",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F24",
+   "symbol": "TON(8B)",
+   "value": 41,
+   "unit": "turnovers",
+   "definition": "binuclear",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "as F23; conv. ca. 22%",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F25",
+   "symbol": "initiation k, 7M / 7Ba / 7Bb / 7Bc",
+   "value": "26.4 / 26.6 / 26.4 / 27.2 (x1e-4)",
+   "unit": "L mol^-1 s^-1",
+   "definition": "precatalyst initiation with BuVE, 50 C",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "Fig. 1a, cRu 0.06 mM, toluene",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F26",
+   "symbol": "initiation k, 8M / 8B",
+   "value": "0.36 / 0.30 (x1e-4)",
+   "unit": "L mol^-1 s^-1",
+   "definition": "iPr-CAAC",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "Fig. 1b, 50 C",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  },
+  {
+   "id": "F27",
+   "symbol": "initiation k, 15M / 15B / 18M / 18B",
+   "value": "471.6 / 470.7 / 734.4 / 714.9 (x1e-4)",
+   "unit": "L mol^-1 s^-1",
+   "definition": "NHC pairs",
+   "source": "Makol 2026",
+   "source_file": null,
+   "locator": "",
+   "source_type": "figure",
+   "quote": null,
+   "conditions": "Fig. 1c,d, 30 C",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "figure reading, not machine-verified",
+    "ok": null
+   }
+  }
+ ],
+ "derived": [
+  {
+   "id": "Fd_15M",
+   "symbol": "Makol 15M: TON/cap",
+   "value": 0.216,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 54 / (100/0.4 mol %) = 54/250",
+   "note": "conv x cap = 70 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_18M",
+   "symbol": "Makol 18M: TON/cap",
+   "value": 0.41999999999999993,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 70 / (100/0.6 mol %) = 70/167",
+   "note": "conv x cap = 70 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_7M",
+   "symbol": "Makol 7M: TON/cap",
+   "value": 0.948,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 237 / (100/0.4 mol %) = 237/250",
+   "note": "conv x cap = 225 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_7Bc",
+   "symbol": "Makol 7Bc: TON/cap",
+   "value": 0.488,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 122 / (100/0.4 mol %) = 122/250",
+   "note": "conv x cap = 105 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_7Bb",
+   "symbol": "Makol 7Bb: TON/cap",
+   "value": 0.34,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 85 / (100/0.4 mol %) = 85/250",
+   "note": "conv x cap = 82 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_7Ba",
+   "symbol": "Makol 7Ba: TON/cap",
+   "value": 0.2,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 50 / (100/0.4 mol %) = 50/250",
+   "note": "conv x cap = 45 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_8M",
+   "symbol": "Makol 8M: TON/cap",
+   "value": 0.582,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 97 / (100/0.6 mol %) = 97/167",
+   "note": "conv x cap = 112 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_8B",
+   "symbol": "Makol 8B: TON/cap",
+   "value": 0.24599999999999997,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 41 / (100/0.6 mol %) = 41/167",
+   "note": "conv x cap = 37 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_18B",
+   "symbol": "Makol 18B: TON/cap",
+   "value": 0.041999999999999996,
+   "unit": "fraction of S0/c0",
+   "formula": "TON 7 / (100/0.6 mol %) = 7/167",
+   "note": "conv x cap = 7 (conv read off plot); usable only if < 0.5"
+  },
+  {
+   "id": "Fd_n19a",
+   "symbol": "nG 1 ppm TON/cap",
+   "value": 0.0193,
+   "unit": "fraction",
+   "formula": "19300/1e6",
+   "note": "usable"
+  },
+  {
+   "id": "Fd_n19b",
+   "symbol": "nG 50 ppm TON/cap",
+   "value": 0.98,
+   "unit": "fraction",
+   "formula": "19600/2e4",
+   "note": "capped (>0.5)"
+  },
+  {
+   "id": "Fd_n19c",
+   "symbol": "nG(C1) 1 ppm TON/cap",
+   "value": 0.0278,
+   "unit": "fraction",
+   "formula": "27800/1e6",
+   "note": "usable"
+  },
+  {
+   "id": "Fd_n19d",
+   "symbol": "nG(C1) 50 ppm TON/cap",
+   "value": 0.325,
+   "unit": "fraction",
+   "formula": "6500/2e4",
+   "note": "0.33, usable"
+  },
+  {
+   "id": "Fd_n19e",
+   "symbol": "loading slope nG(C1)",
+   "value": -0.3714788593468286,
+   "unit": "d ln TON / d ln loading",
+   "formula": "ln(6500/27800)/ln 50",
+   "note": "cf. order rule slope -(n_d - n_p) = -1 for pure 2nd-order deactivation, first-order propagation"
+  },
+  {
+   "id": "Fd_n21",
+   "symbol": "krel check 18.7/0.118",
+   "value": 158.47457627118644,
+   "unit": "x",
+   "formula": "table says 158",
+   "note": "also 32.5/0.118 = 275 (275), 140/0.118 = 1186 (1186)"
+  }
+ ],
+ "flags": [
+  "P3: Nascimento 2019 SI (S1.2, Table S1) read 2026-10-13: styrene 200 mM in C6H6, 50 C, 24 h, GC-FID; ppm = mol Ru per mol styrene (0.005 mol % = 50 ppm). TON is per styrene converted (inferred: nG 19 600 at 50 ppm is 98 % of the 20 000 cap; a per-stilbene TON would exceed its cap). nG at 50 ppm is capped; nG(C1) is usable at both loadings (2.8 % and 32.5 % of cap). Cap-corrected slope -0.33.",
+  "Makol & Plenio never add a reservoir: mono vs binuclear changes local [Ru], so it tests second-order sensitivity only.",
+  "Makol TONs: several do not equal nominal loading x plotted conversion (15M 54 vs 70; 8M 97 vs ca. 112; 7Bc 122 vs ca. 105). Conversions are read off plots.",
+  "Bailey: temperature of the 20 mM run not located; 1 mM run is at +10 C."
+ ]
+}

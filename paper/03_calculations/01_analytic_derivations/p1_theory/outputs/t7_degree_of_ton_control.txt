@@ -1,0 +1,25 @@
+Part 1: TON_inf = 53.1051;  quasi-stationary J_P/J_D = 53.1194
+  degree of TON control, intermediates (should be 0):
+   I0: -2.2e-12, I1: +4.4e-12, I2: +2.9e-07, I3: -4.4e-12, R: -4.4e-08
+  degree of TON control, transition states:
+   TS01 : X_TON = +0.00006;  X_RC(turnover) - X_RC(deactivation) = +0.00007
+   TS12 : X_TON = +0.01782;  X_RC(turnover) - X_RC(deactivation) = +0.01756
+   TS23 : X_TON = +0.97315;  X_RC(turnover) - X_RC(deactivation) = +0.97314
+   TS30 : X_TON = +0.00901;  X_RC(turnover) - X_RC(deactivation) = +0.00901
+   TSR  : X_TON = +0.00000;  X_RC(turnover) - X_RC(deactivation) = -0.00000
+   TSd1 : X_TON = -0.99745;  X_RC(turnover) - X_RC(deactivation) = -0.99718
+   TSd3 : X_TON = -0.00260;  X_RC(turnover) - X_RC(deactivation) = -0.00260
+  sum over TSs = +1.89e-07
+  TON starting in R: 53.122979; starting at its attachment state I2: 53.122979  (entry point matters only through the partial first cycle; from I0: 53.1051)
+
+Part 2: nonlinear - I0 (rest) <-> X (fast), R <-> I0 (fast), X -> I0 + P (TS_P), X -> D (TS_d1), 2X -> D2 (TS_d2)
+  TON closed form 220.634; ODE 220.634
+   I0 : X_TON = +0.21530;  (n_d - n_p)_eff * x_i = +0.21530   (x_i = 0.2654)
+   X  : X_TON = +0.01072;  (n_d - n_p)_eff * x_i = +0.01072   (x_i = 0.0132)
+   R  : X_TON = +0.58524;  (n_d - n_p)_eff * x_i = +0.58524   (x_i = 0.7214)
+   TSP : X_TON = +1.00000
+   TSd1: X_TON = -0.18875
+   TSd2: X_TON = -0.81125
+  sum over intermediates = +0.81125;  -d ln TON/d ln c0 = +0.81125
+  sum rule with catalyst-unit weights (bimolecular TS counted twice): -1.3e-11
+  ODE check X_TON(R) = +0.58524

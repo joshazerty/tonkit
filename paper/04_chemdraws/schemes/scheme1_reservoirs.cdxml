@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE CDXML SYSTEM "https://static.chemistry.revvitycloud.com/cdxml/CDXML.dtd" >
+<CDXML
+ LabelFont="58"
+ LabelSize="10"
+ LabelFace="96"
+ CaptionFont="58"
+ CaptionSize="10"
+ HashSpacing="2.50"
+ MarginWidth="1.60"
+ LineWidth="0.60"
+ BoldWidth="2"
+ BondLength="14.40"
+ BondSpacing="18"
+ ChainAngle="120"
+ LabelJustification="Auto"
+ CaptionJustification="Left"
+ FractionalWidths="yes"
+ InterpretChemically="yes"
+ HideImplicitHydrogens="no"
+>
+<fonttable><font id="58" charset="x-mac-roman" name="Arial"/></fonttable>
+<colortable><color r="1" g="1" b="1"/><color r="0" g="0" b="0"/><color r="1" g="0" b="0"/><color r="1" g="1" b="0"/><color r="0" g="1" b="0"/><color r="0" g="1" b="1"/><color r="0" g="0" b="1"/><color r="1" g="0" b="1"/><color r="0.35" g="0.35" b="0.35"/></colortable>
+<page id="2" BoundingBox="0 0 504.0 455.0" HeightPages="1" WidthPages="1">
+<t id="11" p="4.00 14.00" Justification="Left" LineHeight="auto"><s font="58" size="9.5" face="1" color="3">Hoveyda–Grubbs boomerang</s></t>
+<t id="12" p="155.10 14.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="0" color="10">Bates et al. 2014; A = </s><s font="58" size="8.0" face="2" color="10">o</s><s font="58" size="8.0" face="0" color="10">-isopropoxystyrene</s><s font="58" size="8.0" face="1" color="10">   order not established</s></t>
+<t id="13" p="196.00 32.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">Ru-1 ([Ru]=CHR) + A</s></t>
+<arrow id="14" BoundingBox="205.00 27.00 249.00 27.00" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 27.00 0" Head3D="249.00 27.00 0"/>
+<arrow id="15" BoundingBox="205.00 30.50 249.00 30.50" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="249.00 30.50 0" Head3D="205.00 30.50 0"/>
+<t id="16" p="255.00 32.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">HII (chelate re-formed)</s></t>
+<t id="17" p="380.92 32.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">reservoir</s></t>
+<t id="18" p="196.00 48.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">Ru-1</s></t>
+<arrow id="19" BoundingBox="205.00 44.70 249.00 44.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 44.70 0" Head3D="249.00 44.70 0"/>
+<t id="20" p="255.00 48.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">decomposed Ru</s></t>
+<t id="21" p="330.52 48.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">pathway not assigned; TON not lowered by A</s></t>
+<t id="22" p="4.00 73.00" Justification="Left" LineHeight="auto"><s font="58" size="9.5" face="1" color="3">Noyori ATH with KOH</s></t>
+<t id="23" p="127.79 73.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="0" color="10">Hall et al. 2019; 1 = RuCl[(</s><s font="58" size="8.0" face="2" color="10">R</s><s font="58" size="8.0" face="0" color="10">,</s><s font="58" size="8.0" face="2" color="10">R</s><s font="58" size="8.0" face="0" color="10">)-TsDPEN](mesitylene)</s><s font="58" size="8.0" face="1" color="10">   first order (model)</s></t>
+<t id="24" p="196.00 91.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">Ru amide 2 + OH</s><s font="58" size="9.0" face="64" color="3">−</s><s font="58" size="9.0" face="0" color="3"> or </s><s font="58" size="9.0" face="2" color="3">i</s><s font="58" size="9.0" face="0" color="3">PrO</s><s font="58" size="9.0" face="64" color="3">−</s></t>
+<arrow id="25" BoundingBox="205.00 86.00 249.00 86.00" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 86.00 0" Head3D="249.00 86.00 0"/>
+<arrow id="26" BoundingBox="205.00 89.50 249.00 89.50" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="249.00 89.50 0" Head3D="205.00 89.50 0"/>
+<t id="27" p="255.00 91.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">base adduct 4</s></t>
+<t id="28" p="330.52 91.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">reservoir; structure not established</s></t>
+<t id="29" p="196.00 107.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">Ru hydride 3</s></t>
+<arrow id="30" BoundingBox="205.00 103.70 249.00 103.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 103.70 0" Head3D="249.00 103.70 0"/>
+<t id="31" p="227.00 99.50" Justification="Center" LineHeight="auto"><s font="58" size="7.5" face="2" color="10">k</s><s font="58" size="7.5" face="32" color="10">5</s></t>
+<t id="32" p="255.00 107.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">hydride-bridged Ru dimers 5  →  Ru nanoparticles</s></t>
+<t id="33" p="255.00 120.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">rate-limiting step of 3 → 5: loss of mesitylene</s></t>
+<t id="34" p="4.00 145.00" Justification="Left" LineHeight="auto"><s font="58" size="9.5" face="1" color="3">Pd–GPhos C–N coupling</s></t>
+<t id="35" p="138.71 145.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="0" color="10">Raguram et al. 2024, model M2; resting state III = GPhosPd(Ar)(OTMS)</s><s font="58" size="8.0" face="1" color="10">   external clock</s></t>
+<t id="36" p="196.00 163.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">4-bromothiazole 1a + NaOTMS</s></t>
+<arrow id="37" BoundingBox="205.00 159.70 249.00 159.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 159.70 0" Head3D="249.00 159.70 0"/>
+<t id="38" p="255.00 163.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">1a-dec</s></t>
+<t id="39" p="295.24 163.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">ring-opened; no Pd involved</s></t>
+<t id="40" p="196.00 179.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">GPhosPd(0) I + 1a-dec</s></t>
+<arrow id="41" BoundingBox="205.00 175.70 249.00 175.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 175.70 0" Head3D="249.00 175.70 0"/>
+<t id="42" p="255.00 179.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">Pd(1a-dec) + GPhos</s></t>
+<t id="43" p="355.72 179.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">GPhos displaced</s></t>
+<t id="44" p="255.00 192.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">branch point at Pd(0) I chosen by the authors; I–IV fit equally well</s></t>
+<t id="45" p="4.00 217.00" Justification="Left" LineHeight="auto"><s font="58" size="9.5" face="1" color="3">CuH hydroboration</s></t>
+<t id="46" p="116.86 217.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="0" color="10">Ryan et al. 2026; L* = (</s><s font="58" size="8.0" face="2" color="10">R</s><s font="58" size="8.0" face="0" color="10">)-DTBM-SEGPHOS</s><s font="58" size="8.0" face="1" color="10">   second order + decaying reservoir</s></t>
+<t id="47" p="196.00 235.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">L*CuH + HBpin</s></t>
+<arrow id="48" BoundingBox="205.00 230.00 249.00 230.00" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 230.00 0" Head3D="249.00 230.00 0"/>
+<arrow id="49" BoundingBox="205.00 233.50 249.00 233.50" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="249.00 233.50 0" Head3D="205.00 233.50 0"/>
+<t id="50" p="255.00 235.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">L*Cu(μ-H)</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">Bpin</s></t>
+<t id="51" p="335.56 235.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">reservoir R</s></t>
+<t id="52" p="196.00 251.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">2 L*CuH</s></t>
+<arrow id="53" BoundingBox="205.00 247.70 249.00 247.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 247.70 0" Head3D="249.00 247.70 0"/>
+<t id="54" p="227.00 243.50" Justification="Center" LineHeight="auto"><s font="58" size="7.5" face="2" color="10">k</s><s font="58" size="7.5" face="32" color="10">dim</s></t>
+<t id="55" p="255.00 251.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">L*</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">Cu</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">H</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">  →  L*</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">Cu</s><s font="58" size="9.0" face="32" color="3">3</s><s font="58" size="9.0" face="0" color="3">H</s><s font="58" size="9.0" face="32" color="3">3</s><s font="58" size="9.0" face="0" color="3">, L*</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">Cu</s><s font="58" size="9.0" face="32" color="3">4</s><s font="58" size="9.0" face="0" color="3">H</s><s font="58" size="9.0" face="32" color="3">4</s><s font="58" size="9.0" face="0" color="3"> + L*</s></t>
+<t id="56" p="196.00 267.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">R</s></t>
+<arrow id="57" BoundingBox="205.00 263.70 249.00 263.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 263.70 0" Head3D="249.00 263.70 0"/>
+<t id="58" p="227.00 259.50" Justification="Center" LineHeight="auto"><s font="58" size="7.5" face="2" color="10">k</s><s font="58" size="7.5" face="32" color="10">dR</s></t>
+<t id="59" p="255.00 267.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">CuH clusters + L* + HBpin</s></t>
+<t id="60" p="391.00 267.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">dominates at low [L*CuH]</s></t>
+<t id="61" p="196.00 283.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">L*Cu(cyclopentyl)</s></t>
+<arrow id="62" BoundingBox="205.00 279.70 249.00 279.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 279.70 0" Head3D="249.00 279.70 0"/>
+<t id="63" p="255.00 283.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">CuH clusters + L* + cyclopentene</s></t>
+<t id="64" p="4.00 308.00" Justification="Left" LineHeight="auto"><s font="58" size="9.5" face="1" color="3">Ru–CAAC metathesis</s></t>
+<t id="65" p="122.32 308.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="0" color="10">Nascimento &amp; Fogg 2019; nG(C1)</s><s font="58" size="8.0" face="1" color="10">   second order (from loading)</s></t>
+<t id="66" p="196.00 326.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">2 RuCl</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">(CAAC)(=CH</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">)</s></t>
+<arrow id="67" BoundingBox="205.00 322.70 249.00 322.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 322.70 0" Head3D="249.00 322.70 0"/>
+<t id="68" p="255.00 326.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">C</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">H</s><s font="58" size="9.0" face="32" color="3">4</s><s font="58" size="9.0" face="0" color="3"> + decomposed Ru</s></t>
+<t id="69" p="365.80 326.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">bimolecular coupling</s></t>
+<t id="70" p="196.00 342.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">ruthenacyclobutane</s></t>
+<arrow id="71" BoundingBox="205.00 338.70 249.00 338.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 338.70 0" Head3D="249.00 338.70 0"/>
+<t id="72" p="255.00 342.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">propene + decomposed Ru</s></t>
+<t id="73" p="380.92 342.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">β-H elimination, 2 % for nG(C1)</s></t>
+<t id="74" p="255.00 355.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">no reservoir in the paper: the reservoir is a prediction of this work</s></t>
+<t id="75" p="4.00 380.00" Justification="Left" LineHeight="auto"><s font="58" size="9.5" face="1" color="3">Fe-TAML / H</s><s font="58" size="9.5" face="32" color="3">2</s><s font="58" size="9.5" face="1" color="3">O</s><s font="58" size="9.5" face="32" color="3">2</s></t>
+<t id="76" p="100.47 380.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="0" color="10">Ma et al. 2024; NT7</s><s font="58" size="8.0" face="1" color="10">   mostly first order (published constants)</s></t>
+<t id="77" p="196.00 398.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">RC + H</s><s font="58" size="9.0" face="32" color="3">2</s><s font="58" size="9.0" face="0" color="3">O</s><s font="58" size="9.0" face="32" color="3">2</s></t>
+<arrow id="78" BoundingBox="205.00 393.00 249.00 393.00" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 393.00 0" Head3D="249.00 393.00 0"/>
+<arrow id="79" BoundingBox="205.00 396.50 249.00 396.50" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="249.00 396.50 0" Head3D="205.00 396.50 0"/>
+<t id="80" p="255.00 398.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">AC</s></t>
+<t id="81" p="275.08 398.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">resting and active catalyst</s></t>
+<t id="82" p="196.00 414.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">AC</s></t>
+<arrow id="83" BoundingBox="205.00 410.70 249.00 410.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 410.70 0" Head3D="249.00 410.70 0"/>
+<t id="84" p="227.00 406.50" Justification="Center" LineHeight="auto"><s font="58" size="7.5" face="2" color="10">k</s><s font="58" size="7.5" face="32" color="10">i</s></t>
+<t id="85" p="255.00 414.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">IC</s></t>
+<t id="86" p="275.08 414.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">also AC + H</s><s font="58" size="8.0" face="32" color="10">2</s><s font="58" size="8.0" face="2" color="10">O</s><s font="58" size="8.0" face="32" color="10">2</s><s font="58" size="8.0" face="2" color="10"> → IC (</s><s font="58" size="8.0" face="2" color="10">k</s><s font="58" size="8.0" face="32" color="10">oi</s><s font="58" size="8.0" face="2" color="10">)</s></t>
+<t id="87" p="196.00 430.00" Justification="Right" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">2 AC</s></t>
+<arrow id="88" BoundingBox="205.00 426.70 249.00 426.70" Z="5" color="3" FillType="None" ArrowheadType="Solid" ArrowheadHead="Full" HeadSize="2000" ArrowheadCenterSize="1750" ArrowheadWidth="500" Tail3D="205.00 426.70 0" Head3D="249.00 426.70 0"/>
+<t id="89" p="227.00 422.50" Justification="Center" LineHeight="auto"><s font="58" size="7.5" face="2" color="10">k</s><s font="58" size="7.5" face="32" color="10">2i</s></t>
+<t id="90" p="255.00 430.00" Justification="Left" LineHeight="auto"><s font="58" size="9.0" face="0" color="3">2 IC</s></t>
+<t id="91" p="285.16 430.00" Justification="Left" LineHeight="auto"><s font="58" size="8.0" face="2" color="10">≤ 30 % of the death at 10–100 nM</s></t>
+</page>
+</CDXML>

@@ -1,0 +1,53 @@
+(b) mixed order k_d1 + k_d2, TON_inf: closed form vs full ODE
+  src B, att B, rho 0.1: K=0: 9.531e+04 (+9.6e-11); K=1: 9.757e+04 (+9.8e-11); K=10: 9.954e+04 (+1.2e-11); K=100: 9.995e+04 (+1.1e-12); K=1000: 9.999e+04 (+3.2e-14)  | gain(K=1000) = 1.05
+  src B, att B, rho 10: K=0: 2.398e+04 (+3.4e-09); K=1: 3.574e+04 (+5.1e-09); K=10: 7.096e+04 (+4.8e-10); K=100: 9.531e+04 (+5.0e-11); K=1000: 9.95e+04 (+1.0e-11)  | gain(K=1000) = 4.15
+  src B, att B, rho 1000: K=0: 690.9 (+1.4e-07); K=1: 1238 (+2.2e-07); K=10: 4938 (+1.6e-08); K=100: 2.398e+04 (+5.6e-10); K=1000: 6.914e+04 (+1.5e-10)  | gain(K=1000) = 100
+  src A, att B, rho 0.1: K=0: 9.531e+06 (+1.1e-07); K=1: 9.757e+06 (+1.0e-07); K=10: 9.954e+06 (+1.0e-07); K=100: 9.995e+06 (+1.0e-07); K=1000: 9.999e+06 (+1.0e-07)  | gain(K=1000) = 1.05
+  src A, att B, rho 10: K=0: 2.398e+06 (+7.2e-07); K=1: 3.574e+06 (+4.6e-07); K=10: 7.096e+06 (+1.8e-07); K=100: 9.531e+06 (+1.1e-07); K=1000: 9.95e+06 (+1.0e-07)  | gain(K=1000) = 4.15
+  src A, att B, rho 1000: K=0: 6.909e+04 (+2.8e-05); K=1: 1.238e+05 (+1.6e-05); K=10: 4.938e+05 (+3.9e-06); K=100: 2.398e+06 (+7.3e-07); K=1000: 6.914e+06 (+1.9e-07)  | gain(K=1000) = 100
+  src B, att A, rho 0.1: K=0: 9.531e+04 (+1.2e-10); K=1: 9.535e+04 (+2.4e-10); K=10: 9.571e+04 (+4.5e-09); K=100: 9.757e+04 (+6.3e-08); K=1000: 9.954e+04 (+3.8e-08)  | gain(K=1000) = 1.04
+  src B, att A, rho 10: K=0: 2.398e+04 (+3.4e-09); K=1: 2.413e+04 (+1.3e-08); K=10: 2.541e+04 (+2.9e-07); K=100: 3.574e+04 (+4.5e-06); K=1000: 7.096e+04 (+3.4e-06)  | gain(K=1000) = 2.96
+  src B, att A, rho 1000: K=0: 690.9 (+1.4e-07); K=1: 696.7 (+5.6e-07); K=10: 748.9 (+1.3e-05); K=100: 1238 (+2.0e-04); K=1000: 4939 (+1.6e-04)  | gain(K=1000) = 7.15
+  ceiling check: TON -> kP/(kd1 fX) as D -> inf; kP/kd1 = 9.901e+04
+  low-TON regime (kd1 = 1e-3, rho = 1e3, src B, att A): closed-form error is O(1/TON):
+     K_R = 100: TON = 12.62, error +1.9e-02  (not counted in the 1 % gate)
+     K_R = 1000: TON = 50.14, error +1.5e-02  (not counted in the 1 % gate)
+
+(a) correspondence P_res(t; c0, D) = D P(t/D; c0/D): full ODE, src = att = B, rho = 100
+  K_R = 3 (D = 3.970): max |P_res(t)/(D P_dil(t/D)) - 1| over t = 1e1..1e6 s: 2.5e-08
+  K_R = 30 (D = 30.703): max |P_res(t)/(D P_dil(t/D)) - 1| over t = 1e1..1e6 s: 2.8e-09
+
+(c) reservoir that decomposes (R -> D, kdR); src = att = B
+  interior optimum D* = 4.542; approximation 0.505 sqrt(kd2 fB^2 c0/kdR) - 1/2 = 4.500
+   D =   1.000: ODE 929.25, closed form 929.25 (+1.1e-07)
+   D =   2.271: ODE 813.52, closed form 813.52 (+2.2e-07)
+   D =   4.542: ODE 897.65, closed form 897.65 (+5.4e-08)
+   D =   9.084: ODE 777.35, closed form 777.35 (-4.4e-09)
+   -> here TON(D*) < TON(1): the reservoir decays too fast to pay (test 0.805 sqrt(kd2 c0/kdR) = 7.97 vs ln(1 + kd2 c0/kd1) = 9.20)
+   kdR = 1e-07: D* = 160.96 (approx 0.505 sqrt(beta_R) - 1/2 = 157.61); TON(D*)/TON(1) = 26.64 (approx 0.805 sqrt(beta_R)/ln(1+rho) = 27.38)
+   D =    1.00: ODE 929.25, closed form 929.25 (+1.1e-07)
+   D =  160.96: ODE 24758, closed form 24758 (+2.5e-10)
+   rho = 1: a decaying reservoir helps at small depth iff kdR/(kd1 fX) < 0.386
+   rho = 100: a decaying reservoir helps at small depth iff kdR/(kd1 fX) < 3.661
+
+(d) cross-deactivation X + R -> 2D (event constant kx); src = att = B
+  kx/(kd2 fX) = 0.00: TON at K_R = 0, 10, 100, 1000 -> 4615 (+2e-08), 2.529e+04 (+3e-09), 6.932e+04 (+2e-10), 9.527e+04 (+5e-11)
+  kx/(kd2 fX) = 0.25: TON at K_R = 0, 10, 100, 1000 -> 4615 (+2e-08), 7361 (+9e-10), 7805 (+3e-10), 7858 (+3e-10)
+  kx/(kd2 fX) = 0.50: TON at K_R = 0, 10, 100, 1000 -> 4615 (+2e-08), 4615 (+5e-10), 4615 (+3e-10), 4615 (+3e-10)
+  kx/(kd2 fX) = 0.75: TON at K_R = 0, 10, 100, 1000 -> 4615 (+2e-08), 3429 (+2e-10), 3354 (+3e-10), 3346 (+3e-10)
+
+(e) dimeric reservoir 2X <-> X2 (K_dim, M-1), turnover kP X, deactivation kd1 X + kd2 X^2
+  c0 = 1e-04: ODE 9826.7, closed form 9826.7 (+1.3e-08)
+  c0 = 1e-03: ODE 2984.5, closed form 2984.5 (+1.9e-08)
+  c0 = 1e-02: ODE 916.9, closed form 916.9 (+2.3e-08)
+  local slope d ln TON/d ln c0 at c0 = 0.1-1 M with kd1 -> 0: -0.521 (limit -1/2)
+(f) dimeric reservoir with first-order deactivation only (no-go must hold):
+  K_dim = 0 M-1 (dimer fraction at t=0: 0.000): TON = 100000 (kP/kd1 = 100000)
+  K_dim = 1000 M-1 (dimer fraction at t=0: 0.500): TON = 100000 (kP/kd1 = 100000)
+  K_dim = 1e+06 M-1 (dimer fraction at t=0: 0.978): TON = 100000 (kP/kd1 = 100000)
+
+(g) bimetallic turnover 2X -> 2X + P (rate kP2 X^2), first-order death: gain = 1/D
+  K_R = 0: ODE 50000, closed form (kP2/kd1) c0/(2D) = 50000
+  K_R = 9: ODE 5000, closed form (kP2/kd1) c0/(2D) = 5000
+
+Worst relative deviation, closed form vs full ODE, all T3 checks: 2.0e-04

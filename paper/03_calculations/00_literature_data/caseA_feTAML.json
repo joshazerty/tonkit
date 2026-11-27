@@ -1,0 +1,344 @@
+{
+ "case": "A",
+ "title": "Fe-TAML / H2O2 (NewTAML NT7, ultradilute)",
+ "system": "Fe-TAML activator; adduct reservoir (substrate/TAML) on resting catalyst; AC deactivated by first-order, second-order and H2O2-oxidative paths",
+ "papers": [
+  "Ma 2024 (+SI)",
+  "Somasundar 2018 (+SI)",
+  "Chakraborty 2026 (read, no constants taken)"
+ ],
+ "classification": "Mixed first/second order deactivation from the active catalyst (AC): -d[AC]/dt = ki[AC] + k2i[AC]^2 + koi[H2O2][AC]. Reservoir (substrate-TAML adduct) sits on the resting catalyst (RC), deactivation on AC.",
+ "entries": [
+  {
+   "id": "A01",
+   "symbol": "k_i",
+   "value": 0.00027,
+   "unit": "s^-1",
+   "definition": "first-order inactivation of AC",
+   "source": "Ma 2024",
+   "source_file": "Ma2024_TAMLTracePharmaceuticals.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "× 10−4 s−1, 4.1 × 103 M−1 s−1, and 0.73 M−1 s−1, respectively",
+   "conditions": "NT7/H2O2, ultradilute pharmaceutical oxidation (Section 3.1)",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "Rate law, eq 5: ki[AC] + k2i[AC]^2 + koi[H2O2][AC] = loss of AC: k2i = k_d2 on the consumption convention (no factor 2), assuming that rate is -d[AC]/dt.",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 290,
+    "pdf_page_of_txt": 5,
+    "ok": true
+   }
+  },
+  {
+   "id": "A02",
+   "symbol": "k_2i",
+   "value": 4100.0,
+   "unit": "M^-1 s^-1",
+   "definition": "second-order inactivation of AC (bimolecular AC + AC)",
+   "source": "Ma 2024",
+   "source_file": "Ma2024_TAMLTracePharmaceuticals.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "× 10−4 s−1, 4.1 × 103 M−1 s−1, and 0.73 M−1 s−1, respectively",
+   "conditions": "as A01",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 290,
+    "pdf_page_of_txt": 5,
+    "ok": true
+   }
+  },
+  {
+   "id": "A03",
+   "symbol": "k_oi",
+   "value": 0.73,
+   "unit": "M^-1 s^-1",
+   "definition": "oxidative inactivation AC + H2O2 -> IC",
+   "source": "Ma 2024",
+   "source_file": "Ma2024_TAMLTracePharmaceuticals.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "× 10−4 s−1, 4.1 × 103 M−1 s−1, and 0.73 M−1 s−1, respectively",
+   "conditions": "as A01",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 290,
+    "pdf_page_of_txt": 5,
+    "ok": true
+   }
+  },
+  {
+   "id": "A04",
+   "symbol": "bimolecular share",
+   "value": 0.164,
+   "unit": "fraction",
+   "definition": "quoted contribution of k2i pathway to catalyst deactivation",
+   "source": "Ma 2024",
+   "source_file": "Ma2024_TAMLTracePharmaceuticals.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "that the k2i pathway contributes 16.4% to the catalyst",
+   "conditions": "[NT7] = 100 nM; H2O2 concentration of that condition not recovered (see flags)",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 292,
+    "pdf_page_of_txt": 5,
+    "ok": true
+   }
+  },
+  {
+   "id": "A05",
+   "symbol": "K (substrate-TAML)",
+   "value": "0.6-6.0e5",
+   "unit": "M^-1",
+   "definition": "substrate-TAML adduct equilibrium constants, propranolol on TAMLs 1a-2b",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "Table 1 (see Table S2, SI) to lie in the range of (0.6-6.0) ×",
+   "conditions": "25 C, pH 7/9 phosphate",
+   "uncertainty": null,
+   "note": "Extract prints unit as \"M\"; dG = -(6.5-7.9) kcal/mol requires M^-1.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 443,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "A06",
+   "symbol": "k_I(1a, pH 7)",
+   "value": 2.0,
+   "unit": "M^-1 s^-1",
+   "definition": "rate constant of FeIII -> AC oxidation by H2O2, propranolol runs",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "1a 7.0 2.0 ± 0.1 0.7 ± 0.2",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±0.1",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 290,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A07",
+   "symbol": "k_II(1a, pH 7)",
+   "value": 70,
+   "unit": "M^-1 s^-1",
+   "definition": "AC + propranolol (table lists 10^-2 x kII = 0.7 ± 0.2)",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "1a 7.0 2.0 ± 0.1 0.7 ± 0.2",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±20",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 290,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A08",
+   "symbol": "k_I(1b, pH 7)",
+   "value": 5.0,
+   "unit": "M^-1 s^-1",
+   "definition": "as A06",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "1b 7.0 5.0 ± 0.2 1.4 ± 0.2",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±0.2",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 294,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A09",
+   "symbol": "k_II(1b, pH 7)",
+   "value": 140,
+   "unit": "M^-1 s^-1",
+   "definition": "as A07",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "1b 7.0 5.0 ± 0.2 1.4 ± 0.2",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±20",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 294,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A10",
+   "symbol": "k_I(1c, pH 7)",
+   "value": 90,
+   "unit": "M^-1 s^-1",
+   "definition": "as A06",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "1c 7.0 90 ± 10 146 ± 2",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±10",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 296,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A11",
+   "symbol": "k_II(1c, pH 7)",
+   "value": 14600,
+   "unit": "M^-1 s^-1",
+   "definition": "as A07",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "1c 7.0 90 ± 10 146 ± 2",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±200",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 296,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A12",
+   "symbol": "k_I(2b, pH 7)",
+   "value": 200,
+   "unit": "M^-1 s^-1",
+   "definition": "as A06",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "2b 7.0 200 ± 10 53 ± 24",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±10",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 298,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "A13",
+   "symbol": "k_II(2b, pH 7)",
+   "value": 5300,
+   "unit": "M^-1 s^-1",
+   "definition": "as A07",
+   "source": "Somasundar 2018",
+   "source_file": "Somasundar2018_TAMLSubstrateInhibition.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "2b 7.0 200 ± 10 53 ± 24",
+   "conditions": "25 C, pH 7",
+   "uncertainty": "±2400",
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 298,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  }
+ ],
+ "derived": [
+  {
+   "id": "Ad1",
+   "symbol": "H2O2 needed for 16.4 % share at [AC]=100 nM",
+   "value": 0.0024931506849315073,
+   "unit": "M",
+   "formula": "solve k2i[AC]/(ki + k2i[AC] + koi[H2O2]) = 0.164",
+   "note": "Assumes [AC] = 100 nM (total NT7); AC fraction <1 would raise it further."
+  },
+  {
+   "id": "Ad2",
+   "symbol": "share at [H2O2]=3.5 mM, [AC]=100 nM",
+   "value": 0.1267387944358578,
+   "unit": "fraction",
+   "formula": "same expression",
+   "note": "3.5 mM = the Fig. 6c condition (caption checked in P3)."
+  },
+  {
+   "id": "Ad3",
+   "symbol": "integrated k2i fraction, 100 nM, 1 mM H2O2",
+   "value": 0.1619763307559099,
+   "unit": "fraction",
+   "formula": "1 - ln(1+rho)/rho, rho = k2i c0/(ki + koi[H2O2])",
+   "note": "P3: matches the quoted 16.4 % (rounded constants)."
+  }
+ ],
+ "flags": [
+  "SYSTEM MISMATCH: K and kI/kII are for propranolol on TAMLs 1a-2b (Somasundar); ki/k2i/koi are for NT7 (Ma). No source gives all constants for one system. NT7 kI and kII are not in Ma 2024.",
+  "K[S] inhibition is negligible at ultradilute substrate, so the reservoir is shallow in the Ma regime; Case A cannot test reservoir depth quantitatively.",
+  "P3: the 16.4 % bimolecular share at 100 nM is reproduced as the integrated fraction of NT7 dying by the k2i path during a full decay at 1 mM H2O2 (Fig. 6a/b conditions): 16.2 % from the rounded constants (Ad3). The instantaneous ratio needs 2.5 mM H2O2 (Ad1). Not decidable from the text which one the authors used.",
+  "P3: the Fig. 6a TON pair (1245 at 10 nM, 195 at 100 nM) is explained by substrate capping alone (catalyst-limited ratio 0.86 vs reported 0.16); a reservoir could raise TON by at most 1.02x (10 nM) / 1.19x (100 nM). Case A stays qualitative."
+ ]
+}

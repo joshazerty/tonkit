@@ -1,0 +1,11 @@
+y* = 3.921553635, x* = 0.5049762122, g* = 0.8047423425, x*·ln(1+y*) = 0.8047423425, event-convention prefactor sqrt(2)x* = 0.714144
+slow release (QSS): z* = 1.256431209, koff T = 2.51286, eff = 0.902512, t_half/T = 0.2758
+beta=1e+02: ODE optimum D*=5.04976 (x* sqrt(beta)=5.04976); P*=8.047423 (g* sqrt(beta)=8.047423)
+beta=1e+04: ODE optimum D*=50.49763 (x* sqrt(beta)=50.49762); P*=80.474234 (g* sqrt(beta)=80.474234)
+mixed order, beta=1e4, D* for gamma = 0, 0.3, 3, 30: [np.float64(50.5), np.float64(50.55), np.float64(51.01), np.float64(55.58)]
+slow release Bessel closed form vs ODE (6 points): max rel dev 8.7e-11
+  beta=1e+02: exact optimum koff T = 3.040, efficiency 0.8952
+  beta=1e+04: exact optimum koff T = 2.560, efficiency 0.9019
+  beta=1e+06: exact optimum koff T = 2.517, efficiency 0.9024
+constant addition beta=1e+02: ODE 9.30685282, ln cosh sqrt(beta) = 9.30685282, eff 0.9307
+constant addition beta=1e+04: ODE 99.30685282, ln cosh sqrt(beta) = 99.30685282, eff 0.9931

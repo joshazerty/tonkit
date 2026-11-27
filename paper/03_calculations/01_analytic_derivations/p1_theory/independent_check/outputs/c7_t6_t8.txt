@@ -1,0 +1,33 @@
+T7 linear: TON = 10.19
+   X_TON(I0) = +1.33e-10
+   X_TON(I1) = +0.00e+00
+   X_TON(I2) = +0.00e+00
+   X_TON(I3) = +4.44e-11
+   X_TON(R) = -2.24e-08
+   X_TON(TS ('I0', 'I1')) = +0.00001;  X_RC(P) - X_RC(D) = +0.00003
+   X_TON(TS ('I1', 'I2')) = +0.11537;  X_RC(P) - X_RC(D) = +0.10548
+   X_TON(TS ('I2', 'I3')) = +0.19020;  X_RC(P) - X_RC(D) = +0.19008
+   X_TON(TS ('I3', 'I0')) = +0.69992;  X_RC(P) - X_RC(D) = +0.69978
+   X_TON(TS ('I1', 'd1')) = -0.81320;  X_RC(P) - X_RC(D) = -0.80308
+   X_TON(TS ('I3', 'd2')) = -0.19230;  X_RC(P) - X_RC(D) = -0.19230
+   X_TON(TS ('I2', 'R')) = +0.00000;  X_RC(P) - X_RC(D) = -0.00000
+   sum over TS = +3.3e-07;  QSD ratio J_P/J_D = 10.30 vs TON 10.19
+T7 nonlinear: (n_d-n_p)_eff = -dlnTON/dlnc0 = 0.75836
+   X_TON(I0) = +0.43537   (n_d-n_p)_eff x_i = +0.43537
+   X_TON(X) = +0.05892   (n_d-n_p)_eff x_i = +0.05892
+   X_TON(R) = +0.26407   (n_d-n_p)_eff x_i = +0.26407
+T6 case a: dlnTON/dlnL = +1.0000
+T6 case b: dlnTON/dlnL = -0.0000
+T6 case c: dlnTON/dlnL = -1.0000
+T6 case d: dlnTON/dlnL = +0.0000
+T6 case e: dlnTON/dlnL = +0.5829; predicted (-s_c0)*dlnD/dlnL = 0.7772*0.7500 = 0.5829
+T8 conversion cap (first-order death):
+   c0=2e-07: conversion 0.004, ODE slope -0.0020, formula -1-(1-X)ln(1-X)/X = -0.0020
+   c0=1e-06: conversion 0.020, ODE slope -0.0100, formula -1-(1-X)ln(1-X)/X = -0.0100
+   c0=3e-06: conversion 0.058, ODE slope -0.0297, formula -1-(1-X)ln(1-X)/X = -0.0297
+   c0=6e-06: conversion 0.113, ODE slope -0.0588, formula -1-(1-X)ln(1-X)/X = -0.0588
+   c0=1e-05: conversion 0.181, ODE slope -0.0967, formula -1-(1-X)ln(1-X)/X = -0.0967
+T8 fixed horizon beta=1: slope -0.27865 vs -0.27865
+T8 fixed horizon beta=10: slope -0.62088 vs -0.62088
+T8 fixed horizon beta=1000: slope -0.85540 vs -0.85540
+T8 secant: slope -0.3715; u(1 ppm) = 0.2489 -> c* = 4.02 ppm; rho(50 ppm) = 12.45; max gain 4.79; ceiling 31132; check from 1 ppm: 31132

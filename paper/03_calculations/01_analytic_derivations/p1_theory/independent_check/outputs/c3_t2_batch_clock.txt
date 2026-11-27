@@ -1,0 +1,38 @@
+closed batch: P_inf / P_inf(no reservoir) - 1
+ c0=1e-05: conversion 0.018; ODE vs QSS prediction -5.5e-03 (c0/S0=2e-04); live left 5.0e-72
+    A+L fast K=50                              +3.10e-05
+    A+L slow (1e-3) K=50                       +4.50e-06
+    C+P adduct K_P=1e4/M                       +1.61e-05
+    B reservoir K=20, slow 1e-3, full          +4.14e-03
+    A+2S adduct K=4e4/M^2 (D up to 101)        -1.31e-04
+    NEG CONTROL: A+L K=50 with R->dead 1e-3    -1.09e-01
+ c0=5e-05: conversion 0.089; ODE vs QSS prediction -5.7e-03 (c0/S0=1e-03); live left -4.9e-79
+    A+L fast K=50                              +1.54e-04
+    A+L slow (1e-3) K=50                       +2.27e-05
+    C+P adduct K_P=1e4/M                       +1.43e-04
+    B reservoir K=20, slow 1e-3, full          +4.72e-03
+    A+2S adduct K=4e4/M^2 (D up to 101)        -6.44e-04
+    NEG CONTROL: A+L K=50 with R->dead 1e-3    -1.05e-01
+ c0=2e-04: conversion 0.310; ODE vs QSS prediction -6.2e-03 (c0/S0=4e-03); live left -7.9e-66
+    A+L fast K=50                              +5.99e-04
+    A+L slow (1e-3) K=50                       +9.37e-05
+    C+P adduct K_P=1e4/M                       +6.80e-04
+    B reservoir K=20, slow 1e-3, full          +6.92e-03
+    A+2S adduct K=4e4/M^2 (D up to 101)        -2.42e-03
+    NEG CONTROL: A+L K=50 with R->dead 1e-3    -9.24e-02
+external clock (S decays, ks): ODE vs Eq. (clock) quadrature vs Psi
+ ks=1e-05 K_L=    0: D=  1.000 z=  0.000  ODE 0.9995  quadrature 1.0051  Psi 0.9995  (ODE/quad-1 -5.5e-03)
+ ks=1e-05 K_L=   10: D=  1.548 z=  0.001  ODE 0.9993  quadrature 1.0048  Psi 0.9993  (ODE/quad-1 -5.5e-03)
+ ks=1e-05 K_L=  100: D=  6.480 z=  0.003  ODE 0.9971  quadrature 1.0026  Psi 0.9971  (ODE/quad-1 -5.5e-03)
+ ks=1e-04 K_L=    0: D=  1.000 z=  0.005  ODE 0.9955  quadrature 1.0010  Psi 0.9955  (ODE/quad-1 -5.5e-03)
+ ks=1e-04 K_L=   10: D=  1.548 z=  0.007  ODE 0.9930  quadrature 0.9985  Psi 0.9930  (ODE/quad-1 -5.5e-03)
+ ks=1e-04 K_L=  100: D=  6.480 z=  0.030  ODE 0.9714  quadrature 0.9769  Psi 0.9720  (ODE/quad-1 -5.6e-03)
+ ks=1e-03 K_L=    0: D=  1.000 z=  0.046  ODE 0.9581  quadrature 0.9635  Psi 0.9581  (ODE/quad-1 -5.6e-03)
+ ks=1e-03 K_L=   10: D=  1.548 z=  0.071  ODE 0.9364  quadrature 0.9418  Psi 0.9377  (ODE/quad-1 -5.7e-03)
+ ks=1e-03 K_L=  100: D=  6.480 z=  0.296  ODE 0.7767  quadrature 0.7820  Psi 0.8032  (ODE/quad-1 -6.8e-03)
+TON0 = 93.75000000000021
+clock equivalence: TON(ks, D) vs TON(D*ks, no reservoir)
+ ks=1e-04 D=1.548: 93.096734 vs 93.098996  rel -2.4e-05
+ ks=1e-04 D=6.480: 91.070049 vs 91.134002  rel -7.0e-04
+ ks=1e-03 D=1.548: 87.790378 vs 87.908570  rel -1.3e-03
+ ks=1e-03 D=6.480: 72.811846 vs 75.200783  rel -3.2e-02

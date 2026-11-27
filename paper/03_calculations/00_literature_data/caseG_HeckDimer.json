@@ -1,0 +1,156 @@
+{
+ "case": "G",
+ "title": "Heck, palladacycle dimer reservoir (Rosner 2001) [candidate, new]",
+ "system": "Pd monomer cycle; inactive dimeric Pd, R*, in pre-equilibrium with the oxidative-addition product [1*] (K_R)",
+ "papers": [
+  "Rosner 2001, JACS 123, 1848"
+ ],
+ "classification": "Explicit dimer reservoir; the model has NO deactivation step, so it is a rate (TOF) model, not a TON model: tests reservoir depth vs loading (>99 % of Pd diverted to dimer), not the order rule.",
+ "entries": [
+  {
+   "id": "G01",
+   "symbol": "k1",
+   "value": 363,
+   "unit": "L mol^-1 h^-1",
+   "definition": "olefin binding to [1*], rate-limiting",
+   "source": "Rosner 2001 (JACS 123, 1848), Table 1",
+   "source_file": "Rosner2001_PalladacycleDimerKinetics.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "k1 (L/mol/h) 363",
+   "conditions": "Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",
+   "uncertainty": null,
+   "note": "Authors: absolute value of at least one constant should be verified independently; relative values and groupings are accurate.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 365,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "G02",
+   "symbol": "k2",
+   "value": 34.2,
+   "unit": "L mol^-1 h^-1",
+   "definition": "step 2 (see Scheme 2)",
+   "source": "Rosner 2001 (JACS 123, 1848), Table 1",
+   "source_file": "Rosner2001_PalladacycleDimerKinetics.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "k2 (L/mol/h) 34.2",
+   "conditions": "Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",
+   "uncertainty": null,
+   "note": "Authors: absolute value of at least one constant should be verified independently; relative values and groupings are accurate.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 366,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "G03",
+   "symbol": "k-2",
+   "value": 114,
+   "unit": "h^-1",
+   "definition": "reverse of step 2",
+   "source": "Rosner 2001 (JACS 123, 1848), Table 1",
+   "source_file": "Rosner2001_PalladacycleDimerKinetics.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "k-2 (/h) 114",
+   "conditions": "Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",
+   "uncertainty": null,
+   "note": "Authors: absolute value of at least one constant should be verified independently; relative values and groupings are accurate.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 367,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "G04",
+   "symbol": "k3",
+   "value": 374,
+   "unit": "h^-1",
+   "definition": "product-forming step",
+   "source": "Rosner 2001 (JACS 123, 1848), Table 1",
+   "source_file": "Rosner2001_PalladacycleDimerKinetics.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "k3 (/h) 374",
+   "conditions": "Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",
+   "uncertainty": null,
+   "note": "Authors: absolute value of at least one constant should be verified independently; relative values and groupings are accurate.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 368,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "G05",
+   "symbol": "K_R",
+   "value": 9990,
+   "unit": "L mol^-1",
+   "definition": "dimer formation equilibrium constant",
+   "source": "Rosner 2001 (JACS 123, 1848), Table 1",
+   "source_file": "Rosner2001_PalladacycleDimerKinetics.txt",
+   "locator": "Table 1",
+   "source_type": "table",
+   "quote": "KR (L/mol) 9990",
+   "conditions": "Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",
+   "uncertainty": null,
+   "note": "Authors: absolute value of at least one constant should be verified independently; relative values and groupings are accurate.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 369,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  },
+  {
+   "id": "G06",
+   "symbol": "Pd diverted to dimer",
+   "value": ">99%",
+   "unit": "fraction",
+   "definition": "model prediction at the fitted conditions",
+   "source": "Rosner 2001",
+   "source_file": "Rosner2001_PalladacycleDimerKinetics.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "The model predicts that more than 99% of the Pd is diverted",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 435,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  }
+ ],
+ "derived": [],
+ "flags": [
+  "K_R has units L/mol, so it multiplies a concentration; project K_R is dimensionless = K_R(L/mol) x [1*]. Stoichiometry (2 x [1*] <=> R*) and the exact species in the product to be confirmed from eq 4-5.",
+  "No deactivation constant is in the model; cannot be used for TON. Reaction is run in calorimetry; TOF at 50% conversion vs [Pd] is the observable (Fig. 5).",
+  "Proposed here; I have not seen Joshua approve it as a case.",
+  "P3 recommendation: rate-only, no deactivation step: keep as a Discussion/introduction example of a dimeric reservoir (rate half-order in Pd), not as a TON case."
+ ]
+}

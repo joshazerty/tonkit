@@ -1,0 +1,42 @@
+{
+ "source": "Bates 2014 Fig. 1b (0.05 mol % HII, 70 C, DCE, anethole + 6 methyl acrylate)",
+ "points": [
+  {
+   "t_h": 0.29,
+   "pct3_noA": 55.7,
+   "pct3_withA": 93.3
+  },
+  {
+   "t_h": 1.0,
+   "pct3_noA": 28.3,
+   "pct3_withA": 58.9
+  },
+  {
+   "t_h": 2.0,
+   "pct3_noA": 24.1,
+   "pct3_withA": 35.0
+  },
+  {
+   "t_h": 3.0,
+   "pct3_noA": 23.1,
+   "pct3_withA": 28.5
+  },
+  {
+   "t_h": 4.0,
+   "pct3_noA": 23.1,
+   "pct3_withA": 26.1
+  }
+ ],
+ "conversion_4h": {
+  "no_A": 76.9,
+  "with_A": 73.9
+ },
+ "TON_4h": {
+  "no_A": 1538.0,
+  "with_A": 1478.0000000000002
+ },
+ "TON_ratio_4h": 0.9609882964889467,
+ "with_A_still_converging_pct_per_h": 2.3999999999999986,
+ "time_stretch_at_noA_1h_conversion": 3.0833333333333344,
+ "reading": "pixel read of the published raster, +-1 % of 3; TON per anethole, 2000 = cap at 0.05 mol %"
+}

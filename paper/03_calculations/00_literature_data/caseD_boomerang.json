@@ -1,0 +1,62 @@
+{
+ "case": "D",
+ "title": "Hoveyda-Grubbs boomerang (Bates 2014)",
+ "system": "Ru alkylidene; styrenyl-ether reservoir by catalyst release-recapture",
+ "papers": [
+  "Bates 2014"
+ ],
+ "classification": "No-go demonstration (first-order). Experimental; no kinetic constants extracted, none to fit.",
+ "entries": [
+  {
+   "id": "D01",
+   "symbol": "TON vs added styrenyl ether",
+   "value": "unchanged",
+   "unit": "qualitative",
+   "definition": "TON (CM of anethole + methyl acrylate) unaffected by added reservoir ligand A; turnover frequency reduced",
+   "source": "Bates 2014",
+   "source_file": "Bates2014_BoomerangMechanism.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "turnover number (TON) was unaffected by added A",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 176,
+    "pdf_page_of_txt": 3,
+    "ok": true
+   }
+  },
+  {
+   "id": "D02",
+   "symbol": "TON(HII), anethole + methyl acrylate CM",
+   "value": 1500,
+   "unit": "turnovers",
+   "definition": "HII reference TON",
+   "source": "Bates 2014",
+   "source_file": "Bates2014_BoomerangMechanism.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "(TON) of 1500 was obtained for HII",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "Loading not captured here; check against the 50% cap before use.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 346,
+    "pdf_page_of_txt": 5,
+    "ok": true
+   }
+  }
+ ],
+ "derived": [],
+ "flags": [
+  "Decomposition is substrate-specific in this system (caveat noted in the prior-work scan). No fit.",
+  "P3 audit: Fig. 1b (0.05 mol % HII, 70 C), pixel-read: without A conversion stops at 77 % (catalyst-limited, TON 1540); with 1 equiv A 74 % at 4 h and still rising 2 %/h (TON ratio >= 0.96) while the clock runs ~3x slower. Direct experimental support for the no-go (03_literature_cases/caseD_boomerang/d1_bates_fig1b.py). D02 (TON 1500) is this run."
+ ]
+}

@@ -1,0 +1,499 @@
+{
+ "case": "B",
+ "title": "CuH hydroboration, (DTBM-SEGPHOS)CuH, cyclopentene/HBpin",
+ "system": "(DTBM-SEGPHOS)CuH + alkene + HBpin; LCuH monomer on-cycle; HBpin adduct LCu(H2Bpin) = reservoir",
+ "papers": [
+  "Ryan 2026 (+SI)",
+  "Ryan 2025 (+SI)"
+ ],
+ "classification": "Mixed order: first/second-order insertion vs second-order LCuH dimerisation (deactivation). Reservoir = HBpin adduct on LCuH (pendant, K ~ 1.9e3 M^-1); drains and decomposes. Best quantitative case: full fitted mechanism, raw time courses (S20-S38), SI tables S1-S19.",
+ "entries": [
+  {
+   "id": "B01",
+   "symbol": "k_ins(cyclopentene)",
+   "value": 1.86,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH + cyclopentene -> LCu(cyclopentyl)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S1, row 'LCuH + cyclopentene → LCu(cyclopentyl)'",
+   "source_type": "SI table",
+   "quote": "1.86 M–1s–1",
+   "conditions": "Table S1; barrier DG(298 K) = 17.1 (14.6 at 230 K)",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B02",
+   "symbol": "k_dim",
+   "value": 17.4,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH dimerisation (deactivation entry step)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S1, row 'LCuH + LCuH → L2Cu2H2'",
+   "source_type": "SI table",
+   "quote": "17.4 M–1s–1",
+   "conditions": "Table S1 header ties DG to 298 K; DG(230 K) = 14.3 in brackets",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "COPASI mass action (event convention): for 2 LCuH -> L2Cu2H2 with v = kdim[LCuH]^2 the LCuH consumption is d[LCuH]/dt = -2 kdim [LCuH]^2, so k_d2(project) = 2 kdim. RESOLVED in P3 (2026-10-13, 03_literature_cases/caseB_cuh/b1_factor2.py): the raw 230 K decay of Table S38 dataset 1 gives 1/[LCuH] slope a = 0.2508 M^-1 s^-1 = 2 x 0.1254 with [LCuH]0 = 8.74e-3 M, i.e. Table S17 kdim = 0.125 is the event constant; the consumption reading misfits by 46x in RMSE.",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B03",
+   "symbol": "K_HBpin",
+   "value": 1890.0,
+   "unit": "M^-1",
+   "definition": "Association constant, LCuH + HBpin <=> adduct",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S1, row 'LCuH + HBpin ⇌ LCu(H2Bpin)'",
+   "source_type": "SI table",
+   "quote": "1.89 × 103 M",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "SI Table S1 prints the unit as \"M\"; association requires M^-1. Confirmed by Table S18 k1/k-1 = 1.89e9/1.00e6 = 1.89e3 M^-1 and DG(298 K) = -4.5 kcal/mol (-RT ln K = -4.48).",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B04",
+   "symbol": "k_ins",
+   "value": 2.04,
+   "unit": "M^-1 s^-1",
+   "definition": "Insertion LCuH + cyclopentene, full-model fit",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'kins', col 0",
+   "source_type": "SI table",
+   "quote": "2.04 M–1s–1",
+   "conditions": "Table S7 (Fig. S62 fit)",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B05",
+   "symbol": "k_BHE",
+   "value": 0.0025499999999999997,
+   "unit": "s^-1",
+   "definition": "beta-H elimination from LCu(cyclopentyl) (reverse of insertion)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'kBHE', col 0",
+   "source_type": "SI table",
+   "quote": "2.55 × 10–3 s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B06",
+   "symbol": "k_tm",
+   "value": 7830.0,
+   "unit": "M^-1 s^-1",
+   "definition": "Transmetalation LCu(cyclopentyl) + HBpin -> LCuH + product",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'ktm', col 0",
+   "source_type": "SI table",
+   "quote": "7.83 × 103 M–1s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B07",
+   "symbol": "k_1",
+   "value": 633000.0,
+   "unit": "M^-1 s^-1",
+   "definition": "HBpin binding to LCuH (adduct formation)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'k1', col 0",
+   "source_type": "SI table",
+   "quote": "6.33 × 105 M–1s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B08",
+   "symbol": "k_-1",
+   "value": 305.0,
+   "unit": "s^-1",
+   "definition": "Adduct dissociation",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'k–1', col 0",
+   "source_type": "SI table",
+   "quote": "3.05 × 102 s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B09",
+   "symbol": "k_dim",
+   "value": 17.5,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH dimerisation, full-model fit",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'kdim', col 0",
+   "source_type": "SI table",
+   "quote": "17.5 M–1s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "COPASI mass action (event convention): for 2 LCuH -> L2Cu2H2 with v = kdim[LCuH]^2 the LCuH consumption is d[LCuH]/dt = -2 kdim [LCuH]^2, so k_d2(project) = 2 kdim. RESOLVED in P3 (2026-10-13, 03_literature_cases/caseB_cuh/b1_factor2.py): the raw 230 K decay of Table S38 dataset 1 gives 1/[LCuH] slope a = 0.2508 M^-1 s^-1 = 2 x 0.1254 with [LCuH]0 = 8.74e-3 M, i.e. Table S17 kdim = 0.125 is the event constant; the consumption reading misfits by 46x in RMSE.",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B10",
+   "symbol": "k_diss1",
+   "value": 2.78e-05,
+   "unit": "s^-1",
+   "definition": "LCu(H2Bpin) -> CuH clusters + L + HBpin (decay of the reservoir itself; SI Fig. S62A)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'kdiss1', col 0",
+   "source_type": "SI table",
+   "quote": "2.78 × 10–5 s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B11",
+   "symbol": "k_diss2",
+   "value": 3.990000000000001e-05,
+   "unit": "s^-1",
+   "definition": "LCu(cyclopentyl) -> CuH clusters + L + cyclopentene (SI Fig. S62A); in the trans-3-hexene model of Fig. S68 kdiss2 acts on LCuH instead",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S7, row 'kdiss2', col 0",
+   "source_type": "SI table",
+   "quote": "3.99 × 10–5 s–1",
+   "conditions": "Table S7",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B12",
+   "symbol": "k_1",
+   "value": 1890000000.0,
+   "unit": "M^-1 s^-1",
+   "definition": "HBpin binding, kinetic simulations of main-text Fig. 9B (Table S18 caption says Fig. 11B: the S18/S19 captions are swapped)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S18, row 'k1', col 0",
+   "source_type": "SI table",
+   "quote": "1.89 × 109 M–1s–1",
+   "conditions": "Table S18: simulation parameters, not a fit",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B13",
+   "symbol": "k_-1",
+   "value": 1000000.0,
+   "unit": "s^-1",
+   "definition": "Adduct dissociation, Fig. 9B simulations (caption says 11B)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S18, row 'k–1', col 0",
+   "source_type": "SI table",
+   "quote": "1.00 × 106 s–1",
+   "conditions": "Table S18",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B14",
+   "symbol": "k_dim",
+   "value": 17.4,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH dimerisation, Fig. 9B simulations (caption says 11B)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S18, row 'kdim', col 0",
+   "source_type": "SI table",
+   "quote": "17.4 M–1s–1",
+   "conditions": "Table S18",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "COPASI mass action (event convention): for 2 LCuH -> L2Cu2H2 with v = kdim[LCuH]^2 the LCuH consumption is d[LCuH]/dt = -2 kdim [LCuH]^2, so k_d2(project) = 2 kdim. RESOLVED in P3 (2026-10-13, 03_literature_cases/caseB_cuh/b1_factor2.py): the raw 230 K decay of Table S38 dataset 1 gives 1/[LCuH] slope a = 0.2508 M^-1 s^-1 = 2 x 0.1254 with [LCuH]0 = 8.74e-3 M, i.e. Table S17 kdim = 0.125 is the event constant; the consumption reading misfits by 46x in RMSE.",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B15",
+   "symbol": "k_diss1",
+   "value": 3.0000000000000004e-05,
+   "unit": "s^-1",
+   "definition": "Fig. 9B simulations (caption says 11B)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S18, row 'kdiss1', col 0",
+   "source_type": "SI table",
+   "quote": "3.00 × 10–5 s–1",
+   "conditions": "Table S18",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B16",
+   "symbol": "k_dim(low T)",
+   "value": 0.125,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH second-order depletion, NMR at -43 C (230 K)",
+   "source": "Ryan 2026 SI",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer_SI.docx",
+   "locator": "Table S17, row 'kdim', col 0",
+   "source_type": "SI table",
+   "quote": "0.125 M–1s–1",
+   "conditions": "Table S17; main text says kdim = 0.13 M^-1 s^-1, DG(230 K) = 14.3 kcal/mol",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "COPASI mass action (event convention): for 2 LCuH -> L2Cu2H2 with v = kdim[LCuH]^2 the LCuH consumption is d[LCuH]/dt = -2 kdim [LCuH]^2, so k_d2(project) = 2 kdim. RESOLVED in P3 (2026-10-13, 03_literature_cases/caseB_cuh/b1_factor2.py): the raw 230 K decay of Table S38 dataset 1 gives 1/[LCuH] slope a = 0.2508 M^-1 s^-1 = 2 x 0.1254 with [LCuH]0 = 8.74e-3 M, i.e. Table S17 kdim = 0.125 is the event constant; the consumption reading misfits by 46x in RMSE.",
+   "qualifier": "",
+   "verified": {
+    "method": "docx CSV",
+    "ok": true
+   }
+  },
+  {
+   "id": "B17",
+   "symbol": "k_dim(230 K, main text)",
+   "value": 0.13,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH dimerisation at -43 C",
+   "source": "Ryan 2026 main text",
+   "source_file": "Ryan2026_DTBMSEGPHOSCuHMonomer.txt",
+   "locator": "Section 2.2",
+   "source_type": "text",
+   "quote": "constant kdim = 0.13 M-1 s-1 (ΔG‡ dim (230 K) = 14.3 kcal mol-1 )",
+   "conditions": "-43 C, no HBpin",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "COPASI mass action (event convention): for 2 LCuH -> L2Cu2H2 with v = kdim[LCuH]^2 the LCuH consumption is d[LCuH]/dt = -2 kdim [LCuH]^2, so k_d2(project) = 2 kdim. RESOLVED in P3 (2026-10-13, 03_literature_cases/caseB_cuh/b1_factor2.py): the raw 230 K decay of Table S38 dataset 1 gives 1/[LCuH] slope a = 0.2508 M^-1 s^-1 = 2 x 0.1254 with [LCuH]0 = 8.74e-3 M, i.e. Table S17 kdim = 0.125 is the event constant; the consumption reading misfits by 46x in RMSE.",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 182,
+    "pdf_page_of_txt": 4,
+    "ok": true
+   }
+  },
+  {
+   "id": "B18",
+   "symbol": "k_dim(298 K) (IPr*CPh3)CuH, Ryan 2025",
+   "value": 0.0023,
+   "unit": "M^-1 s^-1",
+   "definition": "LCuH dimerisation, (IPr*CPh3)CuH (NHC; HBpin adduct not favoured), the no-reservoir contrast. Was mislabelled SEGPHOS before P3.",
+   "source": "Ryan 2025 main text",
+   "source_file": "Ryan2025_CuHAggregation.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "order rate constant of kdim = 2.3 × 10−3 M−1s−1 (std dev. =",
+   "conditions": "298 K",
+   "uncertainty": "std dev 1.7e-4 M^-1 s^-1; DG(298 K) = 21.0 kcal/mol",
+   "note": "",
+   "convention_note": "Same COPASI-vs-slope caveat as B02.",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 267,
+    "pdf_page_of_txt": 5,
+    "ok": true
+   }
+  },
+  {
+   "id": "B19",
+   "symbol": "k_ins range, Ryan 2025 fits (min)",
+   "value": 0.0183,
+   "unit": "M^-1 s^-1",
+   "definition": "kins over the dataset fits in SI (min of 7 listed)",
+   "source": "Ryan 2025 SI",
+   "source_file": "Ryan2025_CuHAggregation_SI.txt",
+   "locator": "",
+   "source_type": "SI table",
+   "quote": "kins 1.83 × 10–2 M–1s–1",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "Catalyst/substrate of each table not individually checked.",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1837,
+    "pdf_page_of_txt": 61,
+    "ok": true
+   }
+  },
+  {
+   "id": "B20",
+   "symbol": "k_ins range, Ryan 2025 fits (max)",
+   "value": 0.0219,
+   "unit": "M^-1 s^-1",
+   "definition": "max of the same series",
+   "source": "Ryan 2025 SI",
+   "source_file": "Ryan2025_CuHAggregation_SI.txt",
+   "locator": "",
+   "source_type": "SI table",
+   "quote": "kins 2.19 × 10–2 M–1s–1",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1808,
+    "pdf_page_of_txt": 60,
+    "ok": true
+   }
+  }
+ ],
+ "derived": [
+  {
+   "id": "Bd1",
+   "symbol": "K_HBpin(S7 fit)",
+   "value": 2075.409836065574,
+   "unit": "M^-1",
+   "formula": "k1/k-1, Table S7",
+   "note": "cf. DFT-derived 1.89e3 (Table S1)"
+  },
+  {
+   "id": "Bd2",
+   "symbol": "K_R(t=0), S7",
+   "value": 180.1455737704918,
+   "unit": "dimensionless",
+   "formula": "K_HBpin x [HBpin]0 = 2.08e+03 x 0.0868",
+   "note": "Initial pool-to-active ratio; HBpin is consumed so K_R falls during the run. Depth = 1 + K_R."
+  },
+  {
+   "id": "Bd3",
+   "symbol": "DG(298 K) from K=1.89e3",
+   "value": -4.469893650521807,
+   "unit": "kcal/mol",
+   "formula": "-RT ln K",
+   "note": "SI: -4.5"
+  },
+  {
+   "id": "Bd4",
+   "symbol": "DG_dim(298 K) from k=17.4",
+   "value": 15.760720179395692,
+   "unit": "kcal/mol",
+   "formula": "Eyring",
+   "note": "SI: 15.8"
+  },
+  {
+   "id": "Bd5",
+   "symbol": "DG_dim(230 K) from k=0.13",
+   "value": 14.277642365707058,
+   "unit": "kcal/mol",
+   "formula": "Eyring",
+   "note": "SI/main: 14.3"
+  },
+  {
+   "id": "Bd6",
+   "symbol": "DG_dim(298 K) from k=2.3e-3 (Ryan 2025)",
+   "value": 21.052379364956163,
+   "unit": "kcal/mol",
+   "formula": "Eyring",
+   "note": "paper: 21.0"
+  }
+ ],
+ "flags": [
+  "Raw time courses are in 00_literature_data/ryan2026/docx_tables (S20-S38), authoritative; text-parse copies in raw_timecourses/ are partly misaligned (S24, S29, S33, S38).",
+  "COPASI factor-of-2: resolved in P3, event convention, k_d2(project) = 2 kdim (see B02).",
+  "P3: Table S13 (trans-3-hexene, racemic/enantiopure, Fig. S68) as printed does not reproduce Fig. S68 even with the Fig. S68 network (kdiss2 on LCuH; R2 0.79-0.89); a refit reproduces it (R2 >= 0.9995) with constants 0.45-1.5x the printed ones (03_literature_cases/caseB_cuh/b3_global_fit.py). Audit: with kdiss2 on the alkyl (as in Figs. S62-S67) the printed constants come close (R2 0.97-0.99, HBpin conversion 0.99/0.86 vs reported 97/87 %), so the Fig. S68 drawing or the COPASI file may differ from the table; the homochiral/heterochiral kdim ratio survives the refit (0.77 vs printed 0.75).",
+  "P3: captions of SI Tables S18 and S19 are swapped (S18 = Fig. 9B deactivation map; S19 = Fig. 11B conversion vs dG_ins).",
+  "P3: Ryan 2025 is (IPr*CPh3)CuH and the (NHC)CuH series (not SEGPHOS); most NHC congeners have a reversible dimer-monomer equilibrium (a dimeric reservoir), so they are not a no-reservoir contrast without remodelling.",
+  "Temperature of the Table S7 fits is not recorded here; kdim = 17.5 matches the 298 K value in Table S1.",
+  "Several fitted kdiss values differ by 10x between datasets; one fit has 8.8e-4 s^-1 (see S8-S11, S13)."
+ ]
+}

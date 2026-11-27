@@ -1,0 +1,6 @@
+dosing bound beta=1e4: bound 100.000; best of 30 random 12-step feeds 96.337; optimised 12-step feed 99.338; batch 9.210
+finite exchange, charged as reservoir: best eff 0.9019 at K_R=9.01e-09, koff T=2.56
+finite exchange, charged as active: best eff 0.8047 at K_R=49.5, koff T=4.8e+12
+start eq: best eff 0.8645 at K_R=13.1, koff T=3.23
+start X: best eff 0.8047 at K_R=49.5, koff T=1e+12
+start X, K=13, koffT=3.2: 0.14813171761887856 ; start eq same: 0.8644438703441021

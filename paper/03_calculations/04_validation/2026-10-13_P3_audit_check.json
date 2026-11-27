@@ -1,0 +1,318 @@
+{
+ "checks": [
+  {
+   "check": "B factor 2, S38 dataset 1: slope(1/[LCuH]) / kdim(S17)",
+   "audit": 2.063701993713275,
+   "reference": 2.0,
+   "deviation": 0.03185099685663739,
+   "tolerance": 0.05,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B factor 2, S38 dataset 2: slope(1/[LCuH]) / kdim(S17)",
+   "audit": 2.0472681475153105,
+   "reference": 2.0,
+   "deviation": 0.02363407375765525,
+   "tolerance": 0.05,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B factor 2, S38 dataset 3: slope(1/[LCuH]) / kdim(S17)",
+   "audit": 2.0252163936912573,
+   "reference": 2.0,
+   "deviation": 0.012608196845628639,
+   "tolerance": 0.05,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S13 racemic, kdiss2 on LCuH: R^2 alkene vs b2",
+   "audit": 0.8910721098818737,
+   "reference": 0.8910721097699389,
+   "deviation": 1.2561818252265766e-10,
+   "tolerance": 0.001,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S13 enantiopure, kdiss2 on LCuH: R^2 alkene vs b2",
+   "audit": 0.789025140370462,
+   "reference": 0.7890251394506798,
+   "deviation": 1.1657197429570942e-09,
+   "tolerance": 0.001,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10: TON_inf without reservoir",
+   "audit": 14.569262513442126,
+   "reference": 14.569349029281076,
+   "deviation": 5.938208960221125e-06,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10: TON_inf at the operating depth",
+   "audit": 19.560225005256488,
+   "reference": 19.56025546925918,
+   "deviation": 1.5574440087595676e-06,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10: optimum depth D*",
+   "audit": 27.382577584063625,
+   "reference": 27.38274862477192,
+   "deviation": 6.246294359968374e-06,
+   "tolerance": 0.03,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10: maximum gain",
+   "audit": 3.3884357818445645,
+   "reference": 3.3884205999478043,
+   "deviation": 4.480523096983546e-06,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10: crossover loading (mM)",
+   "audit": 3.694083090249991,
+   "reference": 3.6940963740651025,
+   "deviation": 3.5959579194333458e-06,
+   "tolerance": 0.01,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B global refit: TON_inf without reservoir",
+   "audit": 17.889954818207,
+   "reference": 17.89115100036533,
+   "deviation": 6.685887108703881e-05,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B global refit: TON_inf at the operating depth",
+   "audit": 65.97425210304351,
+   "reference": 65.9742578982988,
+   "deviation": 8.784115923532454e-08,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B global refit: optimum depth D*",
+   "audit": 52.83522996037863,
+   "reference": 52.835015856319366,
+   "deviation": 4.052313712810118e-06,
+   "tolerance": 0.03,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B global refit: maximum gain",
+   "audit": 5.282922098954698,
+   "reference": 5.28256921722081,
+   "deviation": 6.680115666779507e-05,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B global refit: crossover loading (mM)",
+   "audit": 1.0860413989392863,
+   "reference": 1.086060430955042,
+   "deviation": 1.752390126108505e-05,
+   "tolerance": 0.01,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S7 batch: conversion at 10 h without the adduct",
+   "audit": 0.5142088317830854,
+   "reference": 0.5142088446217565,
+   "deviation": 2.4967814704623947e-08,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S7 batch: t90 with K x 0.1 (h)",
+   "audit": 0.7861111111111111,
+   "reference": 0.8055555555555556,
+   "deviation": 0.019444444444444486,
+   "tolerance": 0.03,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S7 batch: t90 published (h)",
+   "audit": 3.25,
+   "reference": 3.25,
+   "deviation": 0.0,
+   "tolerance": 0.03,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10 batch: conversion at 10 h without the adduct",
+   "audit": 0.4415373431902923,
+   "reference": 0.44153735873099814,
+   "deviation": 3.5196808467752305e-08,
+   "tolerance": 0.005,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10 batch: t90 with K x 0.1 (h)",
+   "audit": 1.538888888888889,
+   "reference": 1.5555555555555556,
+   "deviation": 0.016666666666666607,
+   "tolerance": 0.03,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B S10 batch: t90 published (h)",
+   "audit": 5.266666666666667,
+   "reference": 5.277777777777778,
+   "deviation": 0.011111111111111072,
+   "tolerance": 0.03,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B min D_op/D* over the 7 sets (first write-up: '3-7x')",
+   "audit": 2.8915296331815843,
+   "reference": 2.89,
+   "deviation": 0.0005292848379183646,
+   "tolerance": 0.01,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "B max D_op/D* over the 7 sets",
+   "audit": 5.878161812150251,
+   "reference": 5.88,
+   "deviation": 0.00031261698124984694,
+   "tolerance": 0.01,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C equilibrium conversion, printed k2 = 1, k-2 = 0.032 (closed form)",
+   "audit": 0.9998243764378796,
+   "reference": 0.9998234607715278,
+   "deviation": 9.158280314114364e-07,
+   "tolerance": 0.0002,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C equilibrium conversion, swapped (closed form; paper 86-87 %)",
+   "audit": 0.8705294113969305,
+   "reference": 0.869940868705737,
+   "deviation": 0.0006765318337891291,
+   "tolerance": 0.002,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C initial [2]:[3] ratio, swapped: (k3 AP)/(k2 IPA) (paper: 1:1)",
+   "audit": 0.9889240506329114,
+   "reference": 1.0,
+   "deviation": 0.011075949367088556,
+   "tolerance": 0.02,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C own RHS, 1 equiv: conversion at 120 min (c1 refit)",
+   "audit": 80.20964332406274,
+   "reference": 80.20959363467718,
+   "deviation": 6.194942938630987e-07,
+   "tolerance": 0.003,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C own RHS, 1 equiv: [3] at 8 min (c1 refit)",
+   "audit": 1.1394171708883538,
+   "reference": 1.139163792398145,
+   "deviation": 0.00022242498567770497,
+   "tolerance": 0.003,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C own RHS, 40 equiv: conversion at 120 min (c1 refit)",
+   "audit": 76.01957105522351,
+   "reference": 76.01957116746392,
+   "deviation": 1.4764673927913918e-09,
+   "tolerance": 0.003,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "C own RHS, 40 equiv: [3] at 8 min (c1 refit)",
+   "audit": 0.5932939030712083,
+   "reference": 0.5932939060173867,
+   "deviation": 4.96579921627216e-09,
+   "tolerance": 0.003,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "E per-s reading within 2x of the measured initial rate (ratio printed)",
+   "audit": 1.796166560771513,
+   "reference": 1.0,
+   "deviation": 0.7961665607715129,
+   "tolerance": 1.0,
+   "ok": true,
+   "note": "M2 per s 13.5 mM/min = 1.8x measured; per min 0.22 mM/min = 33x too slow"
+  }
+ ],
+ "s13_printed_both_readings": {
+  "racemic, kdiss2 on LCuH": {
+   "r2_alkene": 0.8910721098818737,
+   "r2_product": 0.8909474811747613,
+   "r2_adduct": 0.9847654660376983,
+   "HBpin_conversion": 0.8977336816611023
+  },
+  "racemic, kdiss2 on alkyl": {
+   "r2_alkene": 0.9884609709872149,
+   "r2_product": 0.9886102980856651,
+   "r2_adduct": 0.9938211215736321,
+   "HBpin_conversion": 0.9910365625011592
+  },
+  "enantiopure, kdiss2 on LCuH": {
+   "r2_alkene": 0.789025140370462,
+   "r2_product": 0.7917023134020753,
+   "r2_adduct": 0.9830671536381012,
+   "HBpin_conversion": 0.7360025324895836
+  },
+  "enantiopure, kdiss2 on alkyl": {
+   "r2_alkene": 0.9739387121494097,
+   "r2_product": 0.9734023180271917,
+   "r2_adduct": 0.9924300565429293,
+   "HBpin_conversion": 0.8634299889363967
+  }
+ },
+ "depth_ratio_per_set": {
+  "S7": 4.486390155343582,
+  "S8": 4.016244388751104,
+  "S9": 5.055957372694578,
+  "S10": 5.878161812150251,
+  "S11": 5.295152785355625,
+  "S1 consensus": 4.099640521257486,
+  "global refit": 2.8915296331815843
+ }
+}

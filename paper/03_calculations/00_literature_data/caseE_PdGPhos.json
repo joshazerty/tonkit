@@ -1,0 +1,178 @@
+{
+ "case": "E",
+ "title": "Pd-GPhos amination (Reichert 2024), time-dependent branching",
+ "system": "Pd/GPhos; deactivation by ligand displacement of complex I by the aryl bromide decomposition product 1a-dec (model M2)",
+ "papers": [
+  "Reichert 2024 (+SI)"
+ ],
+ "classification": "Time-dependent branching (T2): the deactivating species (1a-dec) is generated from substrate during the run, so a reservoir should HURT. Tests T2, not the order rule.",
+ "entries": [
+  {
+   "id": "E01",
+   "symbol": "M2 k1",
+   "value": 100.0,
+   "unit": "not stated",
+   "definition": "M2 k1: I + 1a -> II (oxidative addition)",
+   "source": "Reichert 2024 SI",
+   "source_file": "Reichert2024_PdAminationOffCycle_SI.txt",
+   "locator": "Modeled rate constants for all mechanisms tested (SI p. S38-S39)",
+   "source_type": "SI table",
+   "quote": "M2 k1 1.00E+02 (1.3E+00;6.4E+03) k2 1.30E+00 (3.4E-01;1.6E+00)",
+   "conditions": "",
+   "uncertainty": "16th-83rd percentile 1.3-6.4e3",
+   "note": "Units not stated in the table; SI methods bound rate parameters to 1e-6-1e4 \"M/s\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1632,
+    "pdf_page_of_txt": 39,
+    "ok": true
+   }
+  },
+  {
+   "id": "E02",
+   "symbol": "M2 k2",
+   "value": 1.3,
+   "unit": "not stated",
+   "definition": "M2 k2: II + NaOTMS -> III + NaBr",
+   "source": "Reichert 2024 SI",
+   "source_file": "Reichert2024_PdAminationOffCycle_SI.txt",
+   "locator": "Modeled rate constants for all mechanisms tested (SI p. S38-S39)",
+   "source_type": "SI table",
+   "quote": "M2 k1 1.00E+02 (1.3E+00;6.4E+03) k2 1.30E+00 (3.4E-01;1.6E+00)",
+   "conditions": "",
+   "uncertainty": "16th-83rd percentile 0.34-1.6",
+   "note": "Units not stated in the table; SI methods bound rate parameters to 1e-6-1e4 \"M/s\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1632,
+    "pdf_page_of_txt": 39,
+    "ok": true
+   }
+  },
+  {
+   "id": "E03",
+   "symbol": "M2 k3",
+   "value": 0.2,
+   "unit": "not stated",
+   "definition": "M2 k3: III + 2a -> IV + TMSOH",
+   "source": "Reichert 2024 SI",
+   "source_file": "Reichert2024_PdAminationOffCycle_SI.txt",
+   "locator": "Modeled rate constants for all mechanisms tested (SI p. S38-S39)",
+   "source_type": "SI table",
+   "quote": "k3 2.00E-01 (1.7E-01;2.2E-01) k4 5.70E+01 (8.5E-02;9.8E+07)",
+   "conditions": "",
+   "uncertainty": "16th-83rd percentile 0.17-0.22",
+   "note": "Units not stated in the table; SI methods bound rate parameters to 1e-6-1e4 \"M/s\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1633,
+    "pdf_page_of_txt": 39,
+    "ok": true
+   }
+  },
+  {
+   "id": "E04",
+   "symbol": "M2 k4",
+   "value": 57.0,
+   "unit": "not stated",
+   "definition": "M2 k4: IV -> I + 3a (reductive elimination)",
+   "source": "Reichert 2024 SI",
+   "source_file": "Reichert2024_PdAminationOffCycle_SI.txt",
+   "locator": "Modeled rate constants for all mechanisms tested (SI p. S38-S39)",
+   "source_type": "SI table",
+   "quote": "k3 2.00E-01 (1.7E-01;2.2E-01) k4 5.70E+01 (8.5E-02;9.8E+07)",
+   "conditions": "",
+   "uncertainty": "16th-83rd percentile 0.085-9.8e7",
+   "note": "Units not stated in the table; SI methods bound rate parameters to 1e-6-1e4 \"M/s\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1633,
+    "pdf_page_of_txt": 39,
+    "ok": true
+   }
+  },
+  {
+   "id": "E05",
+   "symbol": "M2 kb",
+   "value": 5.7e-06,
+   "unit": "not stated",
+   "definition": "M2 kb: 1a + NaOTMS -> 1a-dec (Pd-independent)",
+   "source": "Reichert 2024 SI",
+   "source_file": "Reichert2024_PdAminationOffCycle_SI.txt",
+   "locator": "Modeled rate constants for all mechanisms tested (SI p. S38-S39)",
+   "source_type": "SI table",
+   "quote": "kb 5.70E-06 (4.5E-06;9.5E-06) kd2 2.10E+03 (5.6E+01;8.3E+04)",
+   "conditions": "",
+   "uncertainty": "16th-83rd percentile 4.5e-6-9.5e-6",
+   "note": "Units not stated in the table; SI methods bound rate parameters to 1e-6-1e4 \"M/s\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1634,
+    "pdf_page_of_txt": 39,
+    "ok": true
+   }
+  },
+  {
+   "id": "E06",
+   "symbol": "M2 kd2",
+   "value": 2100.0,
+   "unit": "not stated",
+   "definition": "M2 kd2: I + 1a-dec -> deactivated Pd (first order in Pd)",
+   "source": "Reichert 2024 SI",
+   "source_file": "Reichert2024_PdAminationOffCycle_SI.txt",
+   "locator": "Modeled rate constants for all mechanisms tested (SI p. S38-S39)",
+   "source_type": "SI table",
+   "quote": "kb 5.70E-06 (4.5E-06;9.5E-06) kd2 2.10E+03 (5.6E+01;8.3E+04)",
+   "conditions": "",
+   "uncertainty": "16th-83rd percentile 56-8.3e4",
+   "note": "Units not stated in the table; SI methods bound rate parameters to 1e-6-1e4 \"M/s\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 1634,
+    "pdf_page_of_txt": 39,
+    "ok": true
+   }
+  },
+  {
+   "id": "E07",
+   "symbol": "M2 identity",
+   "value": "ligand displacement",
+   "unit": "qualitative",
+   "definition": "M2 = catalyst deactivation by ligand displacement of complex I by 1a-dec",
+   "source": "Reichert 2024",
+   "source_file": "Reichert2024_PdAminationOffCycle.txt",
+   "locator": "",
+   "source_type": "text",
+   "quote": "Ligand displacement by 1a-dec (M2) is the most likely catalyst",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 304,
+    "pdf_page_of_txt": 6,
+    "ok": true
+   }
+  }
+ ],
+ "derived": [],
+ "flags": [
+  "Only k3 and kb are tightly constrained; k1, k4 and kd2 span 3-9 orders of magnitude.",
+  "P3: steps transcribed from SI Fig. S35 (E01-E06; checked against the scheme in the audit). Units not printed; per second gives an initial rate 1.8x the measured one (Fig. 2B) and a stall at half loading, per minute is 30x too slow. Audit against Fig. 2A (digitised): the printed M2 (and M9) constants run 1.5-2x fast and stall at 56 % instead of 37 % at 0.45 mol % (RMSE 0.06-0.07 M): qualitative only. M9 (best overall in the paper) adds a reversible off-cycle complex V (K_A = 0.14).",
+  "P3: 1a-dec is made by the base independently of Pd, so the Pd hazard grows with real time (external clock, T2): a reservoir lowers TON as D^-1/2 at trace Pd, faster at 3.2 mM Pd where dying Pd titrates the 1a-dec."
+ ]
+}

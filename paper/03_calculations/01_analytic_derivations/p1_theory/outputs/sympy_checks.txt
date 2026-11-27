@@ -1,0 +1,28 @@
+PASS  T1 generating function E[z^N] identical with/without pendant reservoirs (symbolic)
+PASS  T1 corollary: mean lifetime <tau> = <tau0> + K_R <T_a0>
+PASS  T2 int_0^inf exp(-a(e^{lambda t}-1)) dt = e^a E1(a)/lambda  (mpmath, a=2.7, lambda=0.3)
+PASS  T2 reservoir of depth D == external clock run D times faster (mpmath)
+PASS  T3 TON_inf mixed order: (1/c0) int_0^c0 kP/(kd1 + kd2 c/D) dc = kP D/(kd2 c0) ln(1 + kd2 c0/(D kd1))
+PASS  T3/T4 c(t) solves dc/dt = -(kd1/D) c - (kd2/D^2) c^2, c(0) = c0
+PASS  T3/T4 P(t) solves dP/dt = (kP/D) c(t), P(0) = 0
+PASS  T3 correspondence P_res(t; c0, D) = D * P_dil(t/D; c0/D)
+PASS  T3 decaying reservoir: dTON/dD|_{D=1} = (kP/(rho kd1)) [ln(1+rho) - rho (1 + kdR/kd1)/(1+rho)]
+PASS  T3 cross: d/dD [kap(D)/D] = (2 fX kx - kd2 fX^2)/D^2  (reservoir helps iff kx < kd2 fX/2)
+PASS  T3 dimeric reservoir: int_0^X0 (1+4K X)/(kd1+kd2 X) dX closed form
+PASS  T3 n_p = 2, n_d = 1: TON_inf = (kP/kd1) c0/(2D)
+PASS  T4 d/dx[x ln(1+1/x^2)] = ln(1+1/x^2) - 2/(1+x^2)
+PASS  T4 x* = 0.504976212228, y* = 3.92155363457, g* = 2x*/(1+x*^2) = 0.804742342549 = x* ln(1+1/x*^2)
+PASS  T4 constant feed X = sqrt(F/k) tanh(sqrt(Fk) t) solves dX/dt = F - k X^2
+PASS  T4 constant feed int_0^T X dt = (1/k) ln cosh(sqrt(Fk) T)
+PASS  T4 slow release: X = y'/(k y), y = I0(xi)K1(xi0) + K0(xi)I1(xi0) solves dX/dt = koff c0 e^{-koff t} - k X^2
+PASS  T4 Wronskian identity I0 K1 + K0 I1 = 1/x used for y(0)
+PASS  T4 slow-release QSS optimum: e^z - 1 = 2z -> z* = 1.256431209, koff T = 2.5128624, efficiency sqrt(2)(1-e^-z)/sqrt(z) = 0.90251247
+PASS  T4 bound: Xi* = T/(2 kd2)(-kd1 + sqrt(kd1^2 + 4 kd2 c0/T))
+PASS  T3 decaying reservoir optimum: D* = 0.505 sqrt(kd2 c0/kdR) + (-0.342284) + o(1)
+PASS  T7 d ln TON/dG_A = 0 and d ln TON/dG_B = 0 at fixed TS energies (exact, symbolic)
+PASS  T7 sum over TSs of d ln TON/dG_TS = 0
+PASS  T6 two-channel slope = (kd K/L)/(kd K/L + kdB) (population-weighted Delta n_L)
+PASS  T8 mixed-order loading slope s(u) = -1 + u/((1+u) ln(1+u))
+PASS  T8 conversion bias: s_app = -1 - (1-X) ln(1-X)/X for eps proportional to 1/S
+
+26/26 checks passed

@@ -1,0 +1,61 @@
+{
+ "bimolecular_share": [
+  {
+   "H2O2_M": 0.001,
+   "NT7_M": 1e-08,
+   "rho": 0.041,
+   "share_instantaneous": 0.0393852065321806,
+   "share_integrated": 0.01995635041873589
+  },
+  {
+   "H2O2_M": 0.001,
+   "NT7_M": 1e-07,
+   "rho": 0.41,
+   "share_instantaneous": 0.2907801418439716,
+   "share_integrated": 0.1619763307559099
+  },
+  {
+   "H2O2_M": 0.0025,
+   "NT7_M": 1e-08,
+   "rho": 0.019570405727923627,
+   "share_instantaneous": 0.019194756554307118,
+   "share_integrated": 0.009659380939995077
+  },
+  {
+   "H2O2_M": 0.0025,
+   "NT7_M": 1e-07,
+   "rho": 0.19570405727923626,
+   "share_instantaneous": 0.16367265469061873,
+   "share_integrated": 0.08670681820508974
+  },
+  {
+   "H2O2_M": 0.0035,
+   "NT7_M": 1e-08,
+   "rho": 0.014513274336283187,
+   "share_instantaneous": 0.014305652477320309,
+   "share_integrated": 0.007187180941420679
+  },
+  {
+   "H2O2_M": 0.0035,
+   "NT7_M": 1e-07,
+   "rho": 0.14513274336283186,
+   "share_instantaneous": 0.1267387944358578,
+   "share_integrated": 0.06623026469183313
+  }
+ ],
+ "capping": {
+  "cap_10nM": 2000.0000000000002,
+  "cap_100nM": 200.00000000000003,
+  "TON_inf_10nM_inferred": 1948.3694205861152,
+  "TON_inf_100nM_predicted": 1666.0275198764703,
+  "TON_cap_100nM_predicted": 199.9517722275926,
+  "TON_cap_100nM_reported": 195,
+  "catalyst_limited_ratio_100_over_10": 0.8550881071492542,
+  "reported_ratio": 0.1566265060240964
+ },
+ "reservoir_ceiling": {
+  "10 nM": 1.0203627159129722,
+  "100 nM": 1.1932837182295997,
+  "1000 nM": 2.5165099320931166
+ }
+}

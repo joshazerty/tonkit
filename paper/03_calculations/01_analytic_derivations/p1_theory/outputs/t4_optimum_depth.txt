@@ -1,0 +1,65 @@
+x* = 0.504976, y* = 1/x*^2 = 3.92155, g* = 0.80474
+event-rate convention (d[X]/dt = -2 k_ev X^2): D* = 0.7141 sqrt(k_ev c0 T)
+
+1. fast reservoir, pure 2nd order, c0 = 1e-3 M, kd2 = 10 M-1 s-1, T = 1e4 s (beta = 100)
+   D =   1.000: ODE TON(T) =   461.512, closed form   461.512 (-3.2e-11)
+   D =   2.000: ODE TON(T) =   651.621, closed form   651.619 (+2.7e-06)
+   D =   4.040: ODE TON(T) =   793.399, closed form   793.399 (+7.2e-07)
+   D =   5.050: ODE TON(T) =   804.743, closed form   804.742 (+2.9e-07)
+   D =   6.312: ODE TON(T) =   792.533, closed form   792.533 (-5.4e-10)
+   D =  10.000: ODE TON(T) =   693.147, closed form   693.147 (-2.5e-07)
+   D =  20.000: ODE TON(T) =   446.287, closed form   446.287 (-1.7e-07)
+   ODE optimum D = 5.0497 vs x* sqrt(beta) = 5.0498  (-3.0e-06); TON* ODE 804.743 vs g* kP sqrt(T/(kd2 c0)) = 804.742
+   explicit cycle (k1 S = 100, k2 = 1, src = att = B):
+     D =  1.000: ODE   464.137, closed form   464.137 (+1.9e-07)
+     D =  5.050: ODE   804.719, closed form   804.719 (+2.9e-08)
+     D = 15.149: ODE   544.209, closed form   544.209 (-2.3e-08)
+
+2. mixed order with horizon: D* from the closed form, checked by ODE optimisation (beta = 1e4)
+   gamma = kd1 T =   0.0: D* closed form   50.498, ODE   50.498; TON*     80.47 (pure-2nd formula D* = 50.50)
+   gamma = kd1 T =   0.3: D* closed form   50.549, ODE   50.549; TON*     80.35 (pure-2nd formula D* = 50.50)
+   gamma = kd1 T =   3.0: D* closed form   51.010, ODE   51.010; TON*     79.29 (pure-2nd formula D* = 50.50)
+   gamma = kd1 T =  30.0: D* closed form   55.575, ODE   55.575; TON*     69.65 (pure-2nd formula D* = 50.50)
+
+3. slow release from a reservoir (kon = 0, start in R), pure 2nd order, beta = 100
+   koff T =    0.3: ODE TON(T) =  445.3788, Bessel closed form  445.3788 (+8.0e-13)
+   koff T =    1.0: ODE TON(T) =  739.7087, Bessel closed form  739.7087 (+1.9e-12)
+   koff T =    2.5: ODE TON(T) =  889.5309, Bessel closed form  889.5309 (+1.4e-12)
+   koff T =   10.0: ODE TON(T) =  744.8854, Bessel closed form  744.8854 (+1.8e-12)
+   koff T =  100.0: ODE TON(T) =  505.9471, Bessel closed form  505.9471 (-3.0e-12)
+   QSS optimum: koff T = 2 z*, z* = 1.25643 (root of e^z - 1 = 2z) -> koff T = 2.5129; efficiency sqrt(2)(1-e^-z*)/sqrt(z*) = 0.9025
+   beta = 1e+02: exact optimum koff T = 3.0396, efficiency vs bound kP sqrt(c0 T/kd2) = 0.8952
+   beta = 1e+04: exact optimum koff T = 2.5597, efficiency vs bound kP sqrt(c0 T/kd2) = 0.9019
+   beta = 1e+06: exact optimum koff T = 2.5175, efficiency vs bound kP sqrt(c0 T/kd2) = 0.9024
+
+4. slow addition: constant feed of c0 over [0, T]; identity with slow release
+   beta = 1e+02: ODE   930.685, closed form ln cosh   930.685 (+1.0e-11); efficiency 0.9307
+      exponential feed vs slow-release reservoir (koff T = 2.5): 889.530883 vs 889.530883
+   beta = 1e+04: ODE    99.307, closed form ln cosh    99.307 (+1.3e-15); efficiency 0.9931
+      exponential feed vs slow-release reservoir (koff T = 2.5): 90.176271 vs 90.176271
+
+5. efficiency = P(T) / bound,  bound = kP Xi*  (any dosing, dilution or reservoir; same metal)
+   beta     batch   fast-res(D*)   slow-release(opt)   const-feed
+     1e+01   0.758    0.805          0.868             0.781
+     1e+02   0.462    0.805          0.895             0.931
+     1e+03   0.218    0.805          0.900             0.978
+     1e+04   0.092    0.805          0.902             0.993
+     1e+06   0.014    0.805          0.902             0.999
+
+6. reversible reservoir with finite exchange: best TON(T) over K_R for each koff T (beta = 1e4)
+   start R , koff T =     0.1: best K_R =      0.10, efficiency 0.302  (K_R = 0.1: 0.302)
+   start R , koff T =     1.0: best K_R =      0.10, efficiency 0.782  (K_R = 0.1: 0.782)
+   start R , koff T =     3.0: best K_R =      0.10, efficiency 0.897  (K_R = 0.1: 0.897)
+   start R , koff T =    10.0: best K_R =     31.62, efficiency 0.834  (K_R = 0.1: 0.647)
+   start R , koff T =   100.0: best K_R =     42.17, efficiency 0.805  (K_R = 0.1: 0.250)
+   start R , koff T =  1000.0: best K_R =     56.23, efficiency 0.801  (K_R = 0.1: 0.131)
+   start R , koff T = 100000.0: best K_R =     56.23, efficiency 0.801  (K_R = 0.1: 0.100)
+   start eq, koff T =     0.1: best K_R =     10.00, efficiency 0.317  (K_R = 0.1: 0.155)
+   start eq, koff T =     1.0: best K_R =     10.00, efficiency 0.742  (K_R = 0.1: 0.290)
+   start eq, koff T =     3.0: best K_R =     13.34, efficiency 0.864  (K_R = 0.1: 0.323)
+   start eq, koff T =    10.0: best K_R =     31.62, efficiency 0.832  (K_R = 0.1: 0.252)
+   start eq, koff T =   100.0: best K_R =     42.17, efficiency 0.804  (K_R = 0.1: 0.138)
+   start eq, koff T =  1000.0: best K_R =     56.23, efficiency 0.801  (K_R = 0.1: 0.106)
+   start eq, koff T = 100000.0: best K_R =     56.23, efficiency 0.801  (K_R = 0.1: 0.099)
+
+Worst relative deviation in T4 checks: 6.8e-06

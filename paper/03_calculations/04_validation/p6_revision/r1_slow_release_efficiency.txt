@@ -1,0 +1,7 @@
+beta=       10  best eff=0.8683  at koff*T=4.920
+beta=       30  best eff=0.8873  at koff*T=3.605
+beta=      100  best eff=0.8952  at koff*T=3.040
+beta=      300  best eff=0.8985  at koff*T=2.800
+beta=     1000  best eff=0.9004  at koff*T=2.665
+beta=    10000  best eff=0.9019  at koff*T=2.560
+beta=    1e+06  best eff=inf  at koff*T=0.724

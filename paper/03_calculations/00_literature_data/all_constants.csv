@@ -1,0 +1,86 @@
+case,id,symbol,value,unit,source,source_type,verified,txt_page,conditions,definition
+A,A01,k_i,0.00027,s^-1,Ma 2024,text,True,5,"NT7/H2O2, ultradilute pharmaceutical oxidation (Section 3.1)",first-order inactivation of AC
+A,A02,k_2i,4100.0,M^-1 s^-1,Ma 2024,text,True,5,as A01,second-order inactivation of AC (bimolecular AC + AC)
+A,A03,k_oi,0.73,M^-1 s^-1,Ma 2024,text,True,5,as A01,oxidative inactivation AC + H2O2 -> IC
+A,A04,bimolecular share,0.164,fraction,Ma 2024,text,True,5,[NT7] = 100 nM; H2O2 concentration of that condition not recovered (see flags),quoted contribution of k2i pathway to catalyst deactivation
+A,A05,K (substrate-TAML),0.6-6.0e5,M^-1,Somasundar 2018,text,True,6,"25 C, pH 7/9 phosphate","substrate-TAML adduct equilibrium constants, propranolol on TAMLs 1a-2b"
+A,A06,"k_I(1a, pH 7)",2.0,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7","rate constant of FeIII -> AC oxidation by H2O2, propranolol runs"
+A,A07,"k_II(1a, pH 7)",70,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",AC + propranolol (table lists 10^-2 x kII = 0.7 ± 0.2)
+A,A08,"k_I(1b, pH 7)",5.0,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",as A06
+A,A09,"k_II(1b, pH 7)",140,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",as A07
+A,A10,"k_I(1c, pH 7)",90,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",as A06
+A,A11,"k_II(1c, pH 7)",14600,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",as A07
+A,A12,"k_I(2b, pH 7)",200,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",as A06
+A,A13,"k_II(2b, pH 7)",5300,M^-1 s^-1,Somasundar 2018,table,True,4,"25 C, pH 7",as A07
+B,B01,k_ins(cyclopentene),1.86,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S1; barrier DG(298 K) = 17.1 (14.6 at 230 K),LCuH + cyclopentene -> LCu(cyclopentyl)
+B,B02,k_dim,17.4,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S1 header ties DG to 298 K; DG(230 K) = 14.3 in brackets,LCuH dimerisation (deactivation entry step)
+B,B03,K_HBpin,1890.0,M^-1,Ryan 2026 SI,SI table,True,,,"Association constant, LCuH + HBpin <=> adduct"
+B,B04,k_ins,2.04,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S7 (Fig. S62 fit),"Insertion LCuH + cyclopentene, full-model fit"
+B,B05,k_BHE,0.0025499999999999997,s^-1,Ryan 2026 SI,SI table,True,,Table S7,beta-H elimination from LCu(cyclopentyl) (reverse of insertion)
+B,B06,k_tm,7830.0,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S7,Transmetalation LCu(cyclopentyl) + HBpin -> LCuH + product
+B,B07,k_1,633000.0,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S7,HBpin binding to LCuH (adduct formation)
+B,B08,k_-1,305.0,s^-1,Ryan 2026 SI,SI table,True,,Table S7,Adduct dissociation
+B,B09,k_dim,17.5,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S7,"LCuH dimerisation, full-model fit"
+B,B10,k_diss1,2.78e-05,s^-1,Ryan 2026 SI,SI table,True,,Table S7,LCu(H2Bpin) -> CuH clusters + L + HBpin (decay of the reservoir itself; SI Fig. S62A)
+B,B11,k_diss2,3.990000000000001e-05,s^-1,Ryan 2026 SI,SI table,True,,Table S7,LCu(cyclopentyl) -> CuH clusters + L + cyclopentene (SI Fig. S62A); in the trans-3-hexene model of Fig. S68 kdiss2 acts on LCuH instead
+B,B12,k_1,1890000000.0,M^-1 s^-1,Ryan 2026 SI,SI table,True,,"Table S18: simulation parameters, not a fit","HBpin binding, kinetic simulations of main-text Fig. 9B (Table S18 caption says Fig. 11B: the S18/S19 captions are swapped)"
+B,B13,k_-1,1000000.0,s^-1,Ryan 2026 SI,SI table,True,,Table S18,"Adduct dissociation, Fig. 9B simulations (caption says 11B)"
+B,B14,k_dim,17.4,M^-1 s^-1,Ryan 2026 SI,SI table,True,,Table S18,"LCuH dimerisation, Fig. 9B simulations (caption says 11B)"
+B,B15,k_diss1,3.0000000000000004e-05,s^-1,Ryan 2026 SI,SI table,True,,Table S18,Fig. 9B simulations (caption says 11B)
+B,B16,k_dim(low T),0.125,M^-1 s^-1,Ryan 2026 SI,SI table,True,,"Table S17; main text says kdim = 0.13 M^-1 s^-1, DG(230 K) = 14.3 kcal/mol","LCuH second-order depletion, NMR at -43 C (230 K)"
+B,B17,"k_dim(230 K, main text)",0.13,M^-1 s^-1,Ryan 2026 main text,text,True,4,"-43 C, no HBpin",LCuH dimerisation at -43 C
+B,B18,"k_dim(298 K) (IPr*CPh3)CuH, Ryan 2025",0.0023,M^-1 s^-1,Ryan 2025 main text,text,True,5,298 K,"LCuH dimerisation, (IPr*CPh3)CuH (NHC; HBpin adduct not favoured), the no-reservoir contrast. Was mislabelled SEGPHOS before P3."
+B,B19,"k_ins range, Ryan 2025 fits (min)",0.0183,M^-1 s^-1,Ryan 2025 SI,SI table,True,61,,kins over the dataset fits in SI (min of 7 listed)
+B,B20,"k_ins range, Ryan 2025 fits (max)",0.0219,M^-1 s^-1,Ryan 2025 SI,SI table,True,60,,max of the same series
+C,C01,k1,1000,M^-1 s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",1 + KOH -> 2 (irreversible activation); SI unit mL/(mmol s) = L/(mol s)
+C,C02,k2,1,M^-1 s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",2 + iPrOH -> 3 + acetone
+C,C03,k-2,0.032,M^-1 s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",reverse of step 2
+C,C04,k3,1,M^-1 s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",3 + acetophenone -> 2 + alcohol
+C,C05,k-3,0.168,M^-1 s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",reverse of step 3
+C,C06,k4,1,M^-1 s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",2 + KOH -> 4 (reservoir formation)
+C,C07,k-4,0.1,s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",reservoir 4 -> 2 + KOH
+C,C08,k5,0.0001,s^-1,Hall 2019 SI,SI table,True,15,"Kinetic-model parameter list (COPASI/LSODA), 10000 s",3 -> 5 (first-order deactivation)
+C,C09,[acetophenone]0,0.4,M,Hall 2019 SI,SI table,True,15,,substrate
+C,C10,[KOH]0,0.02,M,Hall 2019 SI,SI table,True,15,,base
+D,D01,TON vs added styrenyl ether,unchanged,qualitative,Bates 2014,text,True,3,,TON (CM of anethole + methyl acrylate) unaffected by added reservoir ligand A; turnover frequency reduced
+D,D02,"TON(HII), anethole + methyl acrylate CM",1500,turnovers,Bates 2014,text,True,5,,HII reference TON
+E,E01,M2 k1,100.0,not stated,Reichert 2024 SI,SI table,True,39,,M2 k1: I + 1a -> II (oxidative addition)
+E,E02,M2 k2,1.3,not stated,Reichert 2024 SI,SI table,True,39,,M2 k2: II + NaOTMS -> III + NaBr
+E,E03,M2 k3,0.2,not stated,Reichert 2024 SI,SI table,True,39,,M2 k3: III + 2a -> IV + TMSOH
+E,E04,M2 k4,57.0,not stated,Reichert 2024 SI,SI table,True,39,,M2 k4: IV -> I + 3a (reductive elimination)
+E,E05,M2 kb,5.7e-06,not stated,Reichert 2024 SI,SI table,True,39,,M2 kb: 1a + NaOTMS -> 1a-dec (Pd-independent)
+E,E06,M2 kd2,2100.0,not stated,Reichert 2024 SI,SI table,True,39,,M2 kd2: I + 1a-dec -> deactivated Pd (first order in Pd)
+E,E07,M2 identity,ligand displacement,qualitative,Reichert 2024,text,True,6,,M2 = catalyst deactivation by ligand displacement of complex I by 1a-dec
+F,F01,"k_obs(Ru-6, 20 mM)",0.12,M^-1 s^-1,Bailey 2018,text,True,11,"CD2Cl2, ca. 20 mM; temperature not located in the excerpt read (SI/Exp.)",second-order decomposition of dianiline adduct Ru-6
+F,F02,"k_obs(Ru-6, 1 mM)",0.00019,s^-1,Bailey 2018,text,True,11,"CD2Cl2, 1 mM, +10 C",first-order decomposition at low [Ru]
+F,F03,dianiline inhibition at 1 mM,5% -> 21% Ru-6 remaining,fraction after 1 h,Bailey 2018,text,True,11,"RT, 1 mM",control vs 4 equiv o-dianiline
+F,F04,k_obs 1-H2IMes,0.118,M^-1 s^-1,Nascimento 2021,figure,,,"-10 C, CDCl3, average of two trials; read from 300 dpi render","bimolecular decomposition at -10 C, CDCl3 (Fig. 1 table)"
+F,F05,k_obs 1-C1Ph(I2),0.498,M^-1 s^-1,Nascimento 2021,figure,,,-10 C,iodide analogue
+F,F06,k_obs 1-C1Ph,18.7,M^-1 s^-1,Nascimento 2021,figure,,,"-10 C, CDCl3",CAAC C1Ph
+F,F07,k_obs 1-C3Ph,32.5,M^-1 s^-1,Nascimento 2021,figure,,,"-10 C, CDCl3",CAAC C3Ph
+F,F08,k_obs 1-C1Me,140.0,M^-1 s^-1,Nascimento 2021,figure,,,"-10 C, CDCl3",CAAC C1Me
+F,F09,k_obs 1-C2Me,>140,M^-1 s^-1,Nascimento 2021,figure,,,-10 C,lower limit set by 1-C1Me; too fast to isolate
+F,F10,k_obs 1-C1Ph(I2) in C7D8,0.444,M^-1 s^-1,Nascimento 2021,text,True,2,,solvent check
+F,F11,"TON nG, 1 ppm",19300,turnovers,Nascimento 2019,text,True,3,"styrene 0.2 M, C6H6, 50 C, 24 h; 1 ppm = 0.2 uM Ru (SI Table S1)","styrene self-metathesis, 50 C"
+F,F12,"TON nG, 50 ppm",19600,turnovers,Nascimento 2019,text,True,3,50 ppm,same
+F,F13,"TON nG(C1), 1 ppm",27800,turnovers,Nascimento 2019,text,True,3,1 ppm,same
+F,F14,"TON nG(C1), 50 ppm",6500,turnovers,Nascimento 2019,text,True,3,50 ppm,same
+F,F15,TON(15M),54,turnovers,Makol 2026,text,True,6,"0.4 mol %, 40 C, cRu 0.4 mM, c(methyl oleate) 0.1 M; 28% conversion","ethenolysis of methyl oleate, mononuclear NHC-Ru"
+F,F16,TON(15B),<1,turnovers,Makol 2026,figure,,,"as F15, Fig. 2a",binuclear analogue
+F,F17,TON(18M),70,turnovers,Makol 2026,figure,,,"0.6 mol %, 40 C, cRu 0.4 mM, c 0.067 M, Fig. 2b; conv. ca. 42%",backbone-linked NHC mono
+F,F18,TON(18B),7,turnovers,Makol 2026,figure,,,as F17,binuclear
+F,F19,TON(7M),237,turnovers,Makol 2026,figure,,,"0.4 mol %, 50 C, cRu 0.4 mM, c 0.1 M, Fig. 2c; conv. ca. 90%",Et-CAAC mono
+F,F20,TON(7Bc),122,turnovers,Makol 2026,figure,,,as F19; conv. ca. 42%,"binuclear C12 linker, cRu 31 mM"
+F,F21,TON(7Bb),85,turnovers,Makol 2026,figure,,,as F19; conv. ca. 33%,"binuclear C10 linker, cRu 40 mM"
+F,F22,TON(7Ba),50,turnovers,Makol 2026,figure,,,as F19; conv. ca. 18%,"binuclear C8 linker, cRu 53 mM"
+F,F23,TON(8M),97,turnovers,Makol 2026,figure,,,"0.6 mol %, 50 C, cRu 0.4 mM, c 0.067 M, Fig. 2d; conv. ca. 67%",iPr-CAAC mono
+F,F24,TON(8B),41,turnovers,Makol 2026,figure,,,as F23; conv. ca. 22%,binuclear
+F,F25,"initiation k, 7M / 7Ba / 7Bb / 7Bc",26.4 / 26.6 / 26.4 / 27.2 (x1e-4),L mol^-1 s^-1,Makol 2026,figure,,,"Fig. 1a, cRu 0.06 mM, toluene","precatalyst initiation with BuVE, 50 C"
+F,F26,"initiation k, 8M / 8B",0.36 / 0.30 (x1e-4),L mol^-1 s^-1,Makol 2026,figure,,,"Fig. 1b, 50 C",iPr-CAAC
+F,F27,"initiation k, 15M / 15B / 18M / 18B",471.6 / 470.7 / 734.4 / 714.9 (x1e-4),L mol^-1 s^-1,Makol 2026,figure,,,"Fig. 1c,d, 30 C",NHC pairs
+G,G01,k1,363,L mol^-1 h^-1,"Rosner 2001 (JACS 123, 1848), Table 1",table,True,6,"Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4","olefin binding to [1*], rate-limiting"
+G,G02,k2,34.2,L mol^-1 h^-1,"Rosner 2001 (JACS 123, 1848), Table 1",table,True,6,"Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",step 2 (see Scheme 2)
+G,G03,k-2,114,h^-1,"Rosner 2001 (JACS 123, 1848), Table 1",table,True,6,"Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",reverse of step 2
+G,G04,k3,374,h^-1,"Rosner 2001 (JACS 123, 1848), Table 1",table,True,6,"Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",product-forming step
+G,G05,K_R,9990,L mol^-1,"Rosner 2001 (JACS 123, 1848), Table 1",table,True,6,"Heck: p-bromobenzaldehyde 0.2 M + butyl acrylate 0.28 M, palladacycle 4; global fit of eq 4",dimer formation equilibrium constant
+G,G06,Pd diverted to dimer,>99%,fraction,Rosner 2001,text,True,6,,model prediction at the fitted conditions

@@ -1,0 +1,11 @@
+Case A (Ma 2024, ofloxacin 2e-5 M): caps 2000 (10 nM), 200 (100 nM)
+  TON_cap 1245 -> 1948;  TON_cap 190 -> 599;  ratio 0.308;  s = -0.51
+  TON_cap 1245 -> 1948;  TON_cap 195 -> 738;  ratio 0.379;  s = -0.42
+  TON_cap 1245 -> 1948;  TON_cap 199 -> 1060;  ratio 0.544;  s = -0.26
+  raw ratio 195/1245 = 0.157, s_raw = -0.81
+
+Case F (Nascimento 2019, nG(C1), 1 and 50 ppm, cap 1e6 and 2e4)
+  1-ppm TON x1.0: c* = 5.58 ppm, tau1 = 30652, G(D=10, 50 ppm) = 2.78, ceiling 3.90
+  1-ppm TON x1.5: c* = 2.63 ppm, tau1 = 49906, G(D=10, 50 ppm) = 3.56, ceiling 6.35
+  1-ppm TON x2.0: c* = 1.52 ppm, tau1 = 73374, G(D=10, 50 ppm) = 4.13, ceiling 9.33
+  1-ppm TON x3.0: c* = 0.64 ppm, tau1 = 140403, G(D=10, 50 ppm) = 4.98, ceiling 17.86

@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Scheme 1",
+  "file": "../../04_chemdraws/exports/scheme1_reservoirs.pdf",
+  "caption": "Scheme 1. Reversible off-cycle reservoirs and deactivation channels in the systems analysed, written as labelled formulae taken from the source papers (each line checked against them). Grey notes give the status of each step; the reservoir in F is a prediction of this work."
+ },
+ {
+  "name": "Figure 1",
+  "file": "fig1_concept.pdf",
+  "caption": "Figure 1. (a) A catalytic cycle with a reversible off-cycle reservoir R on state a (depth D = 1 + K_R θ_a) and deactivation from X that is first order (k_d1) or second order (k_d2) in catalyst. (b, c) Product per catalyst against time without (black) and with a reservoir of depth D = 10, for (b) first-order and (c) second-order deactivation: the reservoir slows the clock in both cases but raises TON∞ only in (c)."
+ },
+ {
+  "name": "Figure 2",
+  "file": "fig2_nogo.pdf",
+  "caption": "Figure 2. The no-go theorem. (a) A visit to a pendant reservoir is an excursion that returns the catalyst to the state it left: it adds time but no turnover and no chance of death. (b) Survival function of the number of turnovers N that one catalyst completes before it dies, for first-order deactivation and reservoirs with K_R = 0–1000 (stochastic simulation, 2 × 10⁵ molecules per curve, slow exchange; dotted, exact law). (c) Lifetime survival in the same runs, stretched by the depth D. (d) With second-order deactivation (ρ = 30) the reservoir shifts the whole distribution of N; at D = 100 the 10th percentile rises 22-fold and the mean 7.6-fold."
+ },
+ {
+  "name": "Figure 3",
+  "file": "fig3_order_rule.pdf",
+  "caption": "Figure 3. The order rule. (a) Gain in TON∞ against reservoir depth for different catalyst orders of turnover (n_p) and deactivation (n_d): points, full kinetic model; lines, closed forms. (b, c) TON∞ against catalyst loading for four depths (b) collapses onto one curve when plotted against c0/D (c): a reservoir of depth D is equivalent to D-fold dilution. (d) A reservoir that itself decomposes (rate constant k_dR) has an optimum depth, and its benefit shrinks as k_dR overtakes the first-order death rate of the free catalyst: at ρ = 10³ a reservoir that decays 10 times faster still gains 1.3-fold at its optimum (after a dip at shallow depth), one that decays 100 times faster gains nothing."
+ },
+ {
+  "name": "Figure 4",
+  "file": "fig4_optimum.pdf",
+  "caption": "Figure 4. Optimal depth and the alternatives. (a) TON at horizon T, relative to the bound reachable by ideal dosing, against depth scaled by √β (β = k_d2 c0 T); curves for β = 10²–10⁶ coincide, with the optimum D* = 0.505 √β at 80.5 % of the bound. (b) Finite exchange: the best TON(T) against k_off T when the catalyst is pre-equilibrated with the reservoir, charged in its active form, or charged in its dormant form (squares: slow-release closed form). (c) Product per batch against TON per metal: diluting the catalyst moves along the lower curve, a reservoir or slow addition approaches the bound. (d) Gain of the best reservoir over a batch against second-order (β) and first-order (γ = k_d1 T) deaths possible within T."
+ },
+ {
+  "name": "Figure 5",
+  "file": "fig5_additives.pdf",
+  "caption": "Figure 5. Two ways an additive changes TON. (a) Free-energy profile with a reservoir R below the most populated intermediate I2 and a deactivation branch. (b) Gain against the reservoir constant for R attached to each intermediate: only the populated state matters, because the depth is D = 1 + K_R θ_a (inset: all points against D). (c) Selective additive: TON∞ scales as [L]^Δn_L, where Δn_L is the difference in L content between the turnover-determining and deactivation transition states."
+ },
+ {
+  "name": "Figure 6",
+  "file": "fig6_no_gain.pdf",
+  "caption": "Figure 6. When a reservoir does not raise TON. (a) Cross-metathesis of anethole with methyl acrylate (0.05 mol % HII, 70 °C) without (filled) and with (open) 1 equiv of styrenyl ether A; data from ref [Bates 2014]. (b) The same data with the time of the A run divided by 3.1: the reservoir slows the reaction threefold, and the catalyst-limited TON with A is at least 0.96 of the control after 4 h, still rising. (c) Noyori ATH with 2.5–40 equiv KOH: the factor by which each run is slower than the 1-equiv run, read at matched conversion from the FlowNMR data of ref [Hall 2019]. A pure reservoir gives a constant factor; the base effect is mostly a clock change (1.2–3.1) with a 10–35 % drift. (d) Under an external clock (a poison made from substrate by the base, independently of Pd; network of ref [Raguram 2024]) a reservoir on the resting state lowers TON close to D^−1/2."
+ },
+ {
+  "name": "Figure 7",
+  "file": "fig7_caseB_cuh.pdf",
+  "caption": "Figure 7. Case B: the HBpin adduct of (DTBM-SEGPHOS)CuH as a reservoir against bimolecular aggregation (data and model of ref [Ryan 2026]). (a) The published model (lines) against the raw time course (points) for dataset 1. (b) Gain in TON∞ against depth for the seven constant sets (band; line, Table S7): the operating depth (filled, D = 145–192) lies 2.9–5.9 times beyond the optimum (open, D* = 27–53) because the adduct itself decomposes; dotted, a non-decaying reservoir. (c) Simulated batch (dataset 1 conditions): without the adduct the catalyst aggregates and conversion stops at 44–51 %; a tenfold weaker adduct reaches full conversion 2.2–4.5 times faster. (d) Final TON against copper loading: the adduct pays only above 1.1–3.7 mM Cu; the reported experiments used 3.8–19 mM."
+ },
+ {
+  "name": "Figure 8",
+  "file": "fig8_diagnostic.pdf",
+  "caption": "Figure 8. The loading diagnostic. (a) Slope s = d ln TON∞/d ln c0 against scaled loading; all reservoir depths fall on one curve, and the cases sit where their slopes place them. A reservoir can raise TON only where s < 0. (b) Ru-CAAC metathesis (data of ref [Nascimento 2019]): the two loadings fix the mixed-order model (black), which predicts the gain of a reservoir of depth 10 or 100 (coloured). (c) Two ways to measure a slope that is not there: conversion capping when deactivation competes with substrate binding, and a dimeric resting state or a depleted co-component (−1/2)."
+ },
+ {
+  "name": "Figure 9",
+  "file": "fig9_case_summary.pdf",
+  "caption": "Figure 9. Effect of a reservoir in each system, as the ratio of TON with and without it. Shading: expectation from the deactivation regime. Filled black, measured; filled coloured, model fitted to the published data; open, model of qualitative standing or prediction from loading data. Bars: range over constant sets (B) or range allowed by the data (C). TON definitions: D, TON after 4 h at the catalyst-limited plateau; E, final TON; others, TON∞."
+ },
+ {
+  "name": "Scheme 2",
+  "file": "scheme2_decision_chart.pdf",
+  "caption": "Scheme 2. Deciding whether a reservoir can raise TON, and which strategy to use."
+ },
+ {
+  "name": "TOC",
+  "file": "toc_graphic.pdf",
+  "caption": "TOC graphic, 3.25 × 1.75 in."
+ }
+]

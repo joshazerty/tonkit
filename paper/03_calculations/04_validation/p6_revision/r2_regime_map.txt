@@ -1,0 +1,21 @@
+gamma   rho_at_thresh  beta_min(gain>5%)
+   0.001       1e+04        10
+ 0.00398    2.51e+03        10
+  0.0158         631        10
+  0.0631         158        10
+   0.251        35.5      8.91
+       1        7.08      7.08
+    3.98       0.891      3.55
+    15.8       0.178      2.82
+    63.1       0.126      7.94
+     251       0.112      28.2
+   1e+03       0.112       112
+global min beta with gain > 5%: 2.51188643150958
+beta=3, gamma=10, rho=0.3: gain 1.0618
+beta=5, gamma=5, rho=1: gain 1.0956
+beta=9, gamma=0.001, rho=9e+03: gain 1.0485
+beta=9, gamma=90, rho=0.1: gain 1.0443
+beta=3, gamma=1, rho=3: gain 1.0005
+beta=2, gamma=2, rho=1: gain 1.0005
+beta=4, gamma=4, rho=1: gain 1.0610
+max gain at rho<=0.1: 1.048634263237879

@@ -1,0 +1,4 @@
+48000 molecules with dimer reservoir + time-dependent rates; mean N = 12.383 (exact 12.315), var 164.43 (exact 163.98)
+chi2 vs exact geometric: Power_divergenceResult(statistic=np.float64(49.86124726761962), pvalue=np.float64(0.8216557272796109))
+KS vs no-dimer simulation: KstestResult(statistic=np.float64(0.008340277777777905), pvalue=np.float64(0.32051979620803694), statistic_location=np.int64(12), statistic_sign=np.int8(-1))
+mean final time with dimer reservoir: 281.8417384903302

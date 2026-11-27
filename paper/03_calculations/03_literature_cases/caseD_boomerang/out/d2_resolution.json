@@ -1,0 +1,69 @@
+{
+ "control_TON_obs": 1538.0,
+ "control_TON_inf_capcorrected": 2930.6751369206872,
+ "max_observable_ratio": 1.3003901170351104,
+ "D": 3.1,
+ "rows": [
+  {
+   "rho": 0.0,
+   "G_inf": 1.0,
+   "TON_cap_with_A": 1538.0,
+   "observed_ratio": 1.0,
+   "conversion_with_A": 0.769
+  },
+  {
+   "rho": 0.1,
+   "G_inf": 1.0326385384778463,
+   "TON_cap_with_A": 1559.5757730961263,
+   "observed_ratio": 1.0140284610507975,
+   "conversion_with_A": 0.7797878865480632
+  },
+  {
+   "rho": 0.25,
+   "G_inf": 1.0774701982476702,
+   "TON_cap_with_A": 1587.5789064334165,
+   "observed_ratio": 1.0322359599697115,
+   "conversion_with_A": 0.7937894532167082
+  },
+  {
+   "rho": 0.5,
+   "G_inf": 1.1432509630059928,
+   "TON_cap_with_A": 1625.4767539460968,
+   "observed_ratio": 1.0568769531509081,
+   "conversion_with_A": 0.8127383769730484
+  },
+  {
+   "rho": 1.0,
+   "G_inf": 1.2504026521167462,
+   "TON_cap_with_A": 1679.8977494595297,
+   "observed_ratio": 1.0922612155133482,
+   "conversion_with_A": 0.8399488747297649
+  },
+  {
+   "rho": 2.0,
+   "G_inf": 1.404771404307208,
+   "TON_cap_with_A": 1744.7003008799365,
+   "observed_ratio": 1.1343955142262265,
+   "conversion_with_A": 0.8723501504399682
+  },
+  {
+   "rho": 5.0,
+   "G_inf": 1.6617364644727541,
+   "TON_cap_with_A": 1824.8053591515854,
+   "observed_ratio": 1.1864794272767136,
+   "conversion_with_A": 0.9124026795757927
+  },
+  {
+   "rho": 20.0,
+   "G_inf": 2.045028307746443,
+   "TON_cap_with_A": 1900.0924107101548,
+   "observed_ratio": 1.2354306961704518,
+   "conversion_with_A": 0.9500462053550774
+  }
+ ],
+ "A_run_4h": {
+  "conversion": 0.739,
+  "still_rising_pct_per_h": 2.4,
+  "control_equivalent_hours": 1.2903225806451613
+ }
+}

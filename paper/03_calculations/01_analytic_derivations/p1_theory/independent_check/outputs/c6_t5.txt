@@ -1,0 +1,17 @@
+(ii) product per batch at equal TON per metal theta = Pi/beta (largest beta with that theta):
+  theta=0.1: dilution 3.61, fast res 6.48, slow release 8.00, const add 8.56, bound 10.00
+  theta=0.01: dilution 6.47, fast res 64.76, slow release 81.32, const add 98.61, bound 100.00
+(iii) time to target Pi=8 at fixed metal (beta needed): batch 2979.9579870417283  fast res 98.82487376387154  bound 64 ; crossover Pi = 1.5936235215397376
+(iv) gain of the best fast reservoir over batch (mixed order):
+  beta=1e+02: gamma=0..1 gains 1.74 1.75 1.84
+  beta=1e+03: gamma=0..1 gains 3.68 3.70 3.88
+  beta=1e+04: gamma=0..1 gains 8.74 8.78 9.15
+  beta=1e+06: gamma=0..1 gains 58.25 58.46 60.22
+  constant addition beta=1e+02: gains 2.02 2.03 2.13
+  constant addition beta=1e+03: gains 4.48 4.50 4.72
+  constant addition beta=1e+04: gains 10.78 10.83 11.29
+  constant addition beta=1e+06: gains 72.33 72.59 74.78
+  pure 2nd order: gain = 1.05 at beta = 9.12
+  beta=1e+02: gain = 1.05 at rho = 0.103 (ceiling rho/ln(1+rho) = 1.051)
+  beta=1e+04: gain = 1.05 at rho = 0.102 (ceiling rho/ln(1+rho) = 1.050)
+  beta=1e+06: gain = 1.05 at rho = 0.102 (ceiling rho/ln(1+rho) = 1.050)

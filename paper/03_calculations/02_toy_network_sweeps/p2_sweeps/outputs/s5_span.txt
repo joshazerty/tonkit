@@ -1,0 +1,68 @@
+S5  energetic-span profiles, run-mkm route (G, G_ts -> Eyring), 298.15 K, c0 = 1e-3 M
+baseline (no reservoir): energetic span dE = 18.0 kcal/mol (TDI I2, TDTS TS23); TOF0 engine 0.384193 /s, Kozuch-Shaik 0.384193 /s (dev -8.2e-10)
+populations: I0 3.871e-05, I1 0.03307, I2 0.9669, I3 1.546e-09;  per-pool constants kd1 fX = 5.254e-07 /s (first-order, from I1), kd2 fX^2 = 2.541e-02 /M/s (second-order, from I2, consumption convention)
+rho = kd2 c0/kd1 = 48.4  -> first-order ceiling kP/kd1 = 7.312e+05, maximum reservoir gain rho/ln(1+rho) = 12.40
+
+(a) reservoir depth dG_R = G(I2) - G(R) (dG_R = 0 is K_R = 1, D = 1.97); gains and t_half ratios are relative to the reservoir-free profile; fast exchange (k_off >= 160 /s against TOF 0.38 /s)
+ dG_R       K_R         D  TOF D/TOF0 |  TON first  t½ ratio |  TON mixed     closed       dev   gain  t½ ratio |  TON(T) 2nd      closed       dev   gain
+  0.0         1     1.967    1.000000 | 7.3118e+05     1.967 |      96425      96424  +4.4e-06  1.635     2.666 |  1.6581e+05  1.6581e+05  +2.8e-06  1.583
+  0.5      2.33     3.248    1.000000 | 7.3118e+05     3.248 | 1.3584e+05 1.3584e+05  -7.4e-06  2.304     5.464 |  2.2487e+05  2.2487e+05  +2.9e-06  2.147
+  1.0      5.41     6.229    1.000000 | 7.3118e+05     6.229 | 2.0444e+05 2.0444e+05  -6.7e-07  3.467     13.62 |   3.111e+05   3.111e+05  +1.8e-06  2.971
+  1.5      12.6     13.16    1.000000 | 7.3118e+05     13.16 | 3.0686e+05 3.0686e+05  -8.6e-06  5.205     37.59 |  3.8345e+05  3.8345e+05  +1.6e-06  3.662
+  2.0      29.2     29.27    1.000000 | 7.3118e+05     29.27 |  4.317e+05  4.317e+05  +1.5e-06  7.322     105.3 |  3.4618e+05  3.4618e+05  +2.2e-07  3.306
+  2.5        68     66.75    1.000000 | 7.3118e+05     66.75 | 5.4998e+05 5.4998e+05  +8.7e-06  9.328       284 |  2.0739e+05  2.0739e+05  -7.4e-08  1.980
+  3.0       158     153.9    1.000000 | 7.3118e+05     153.9 | 6.3584e+05 6.3583e+05  +6.6e-06 10.784     725.3 |       97775       97775  -3.2e-08  0.934
+  3.5       368     356.5    1.000000 | 7.3118e+05     356.5 | 6.8568e+05 6.8567e+05  +1.2e-05 11.630      1773 |       42930       42930  -4.5e-09  0.410
+  4.0       855     827.8    1.000000 | 7.3118e+05     827.8 | 7.1061e+05 7.1062e+05  -1.5e-05 12.052      4224 |       18551       18551  +8.2e-08  0.177
+  4.5  1.99e+03      1924    1.000000 | 7.3118e+05      1924 | 7.2216e+05 7.2214e+05  +3.1e-05 12.248      9930 |      7987.7      7987.7  +1.9e-08  0.076
+  5.0  4.62e+03      4472    1.000000 | 7.3118e+05      4472 | 7.2726e+05 7.2725e+05  +8.7e-06 12.335  2.32e+04 |      3436.3      3436.3  +1.6e-09  0.033
+  5.5  1.08e+04  1.04e+04    1.000000 | 7.3118e+05  1.04e+04 | 7.2948e+05 7.2948e+05  -6.8e-06 12.372 5.406e+04 |      1477.9      1477.9  +1.2e-09  0.014
+  first-order death only: TON_inf spread across all depths = 8.6e-07 (relative); t_half(D)/t_half(1) / D: 1.0000 - 1.0000
+  worst |TON/closed - 1|: mixed 3.1e-05, horizon 2.9e-06
+
+(b) attachment state: reservoir of fixed K_R = [R]/[att] on I0, I1, I2 or I3 (mixed-order death; TON0 = 58960 without reservoir)
+ att  theta_att     K_R     G_R  below TDI          D  TOF D/TOF0  TON first / TON0  gain mixed    closed       dev
+  I0   3.87e-05      10   -1.36         no          1    1.000000          0.999999           1         1  +3.8e-06
+  I0   3.87e-05     100   -2.73         no      1.004    1.000000          0.999999       1.003     1.003  +3.7e-06
+  I0   3.87e-05    1000   -4.09         no      1.039    1.000000          0.999999       1.029     1.029  +3.5e-06
+  I0   3.87e-05   10000   -5.46         no      1.387    1.000000          0.999999       1.274     1.273  +3.7e-06
+  I1     0.0331      10   -5.36         no      1.331    1.000000          0.999999       1.235     1.235  +2.6e-06
+  I1     0.0331     100   -6.73        yes      4.307    1.000000          0.999999       2.765     2.765  +3.0e-06
+  I1     0.0331    1000   -8.09        yes      34.07    1.000000          1.000000       7.719     7.719  +2.2e-06
+  I1     0.0331   10000   -9.46        yes      331.7    1.000000          1.000001       11.58     11.58  -1.4e-06
+  I2      0.967      10   -7.36        yes      10.67    1.000000          0.999999       4.681     4.681  -3.4e-06
+  I2      0.967     100   -8.73        yes      97.69    1.000000          0.999999       10.07     10.07  +1.7e-05
+  I2      0.967    1000  -10.09        yes      967.9    1.000000          1.000000        12.1      12.1  +6.8e-06
+  I2      0.967   10000  -11.46        yes       9670    1.000000          1.000000       12.37     12.37  -4.4e-06
+  I3   1.55e-09      10   -3.36         no          1    1.000000          1.000000           1         1  +3.4e-06
+  I3   1.55e-09     100   -4.73         no          1    1.000000          0.999999           1         1  +3.7e-06
+  I3   1.55e-09    1000   -6.09        yes          1    1.000000          1.000000           1         1  +3.7e-06
+  I3   1.55e-09   10000   -7.46        yes          1    1.000000          1.000000           1         1  +3.5e-06
+  => the free energy of R (even below the TDI) does not decide the effect; D = 1 + K_R theta_att does
+
+(c) second-order barrier x reservoir depth, horizon T = 3e7 s (pure second-order death): optimum dG_R from the ODE vs D* = 0.505 sqrt(beta)
+ dG_dim    kd2_eff      beta  TON batch   TON* ODE  TON* pred    gain    D* ODE   D* pred  dG_R* ODE  dG_R* pred
+   16.0  2.173e+01  6.52e+05      236.7  1.149e+04  1.149e+04  48.529     407.7     407.7      3.580       3.580
+   17.0  4.018e+00  1.21e+05       1119  2.672e+04  2.672e+04  23.880     175.3     175.3      3.078       3.078
+   18.0  7.429e-01  2.23e+04       5177  6.213e+04  6.213e+04  12.000     75.38     75.39      2.573       2.573
+   19.0  1.374e-01  4.12e+03  2.328e+04  1.445e+05  1.445e+05   6.207     32.44     32.42      2.063       2.062
+   20.0  2.541e-02       762  1.004e+05   3.36e+05   3.36e+05   3.347     13.93     13.94      1.537       1.537
+   21.0  4.698e-03       141  4.052e+05  7.813e+05  7.813e+05   1.928     5.997     5.995      0.973       0.973
+   22.0  8.688e-04      26.1  1.458e+06  1.817e+06  1.817e+06   1.246     2.578     2.578      0.290       0.290
+   23.0  1.607e-04      4.82  4.212e+06  4.212e+06  4.225e+06   1.000         1     1.109      0.000       0.000
+   24.0  2.971e-05     0.891  8.241e+06  8.241e+06  8.241e+06   1.000         1         1      0.000       0.000
+  (beta < 3.92: no reservoir helps, optimum at dG_R = 0 (no reservoir; a gain of a few 10^-4 at beta = 4.8 is below the ODE resolution); D* ODE comes from a bounded 1-D search, resolution ~1 %)
+
+(d) degree of TON control X_TON,i = -RT d ln TON_inf / d G_i (central difference, step 0.25 kcal/mol, all other G and G_ts fixed)
+                                         G:I0     G:I1     G:I2     G:I3      G:R  TS:TS01  TS:TS12  TS:TS23  TS:TS30  TS:TSd1 TS:TSdim   TS:TSR
+linear: first-order death only        -0.0000  -0.0000  -0.0000  +0.0000        -  +0.0000  +0.0000  +1.0000  +0.0000  -1.0000  -0.0000        -
+nonlinear: mixed order                +0.0000  +0.0254  +0.7225  +0.0000        -  -0.0000  +0.0000  +1.0000  +0.0000  -0.2520  -0.7480        -
+linear + reservoir (dG_R = 3)         +0.0000  +0.0000  -0.0000  +0.0000  -0.0000  +0.0000  +0.0000  +1.0000  +0.0000  -1.0000  -0.0000  +0.0000
+nonlinear + reservoir (dG_R = 3)      -0.0000  +0.0000  +0.0009  +0.0000  +0.1258  -0.0000  +0.0000  +0.9999  -0.0000  -0.8732  -0.1268  +0.0000
+  sum rule (intermediates + R + unimolecular TS + 2 x dimerisation TS) [linear: first-order death only] = -8.51e-07
+  sum rule (intermediates + R + unimolecular TS + 2 x dimerisation TS) [nonlinear: mixed order] = -1.01e-04
+  sum rule (intermediates + R + unimolecular TS + 2 x dimerisation TS) [linear + reservoir (dG_R = 3)] = +5.99e-07
+  sum rule (intermediates + R + unimolecular TS + 2 x dimerisation TS) [nonlinear + reservoir (dG_R = ] = -5.41e-05
+  loading slope s = d ln TON_inf / d ln c0 (nonlinear): without reservoir -0.7484, with reservoir (dG_R = 3) -0.1246
+  [nonlinear: mixed order] sum of X over all intermediates (incl. R) = +0.7479
+  [nonlinear + reservoir (dG_R = ] sum of X over all intermediates (incl. R) = +0.1267

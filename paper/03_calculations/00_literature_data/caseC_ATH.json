@@ -1,0 +1,265 @@
+{
+ "case": "C",
+ "title": "Noyori-type ATH, flow NMR (Hall 2019)",
+ "system": "Ru precatalyst 1 + KOH -> 2; 2 <=> 3 (isopropanol/acetone); 3 + PhCOMe <=> 2 + PhCH(OH)Me; 2 + KOH <=> 4 (off-cycle KOH adduct); 3 -> 5 (first-order decomposition)",
+ "papers": [
+  "Hall 2019 (+SI)"
+ ],
+ "classification": "First-order deactivation (k5) with a KOH adduct pool (k4/k-4): a pure no-go case. Reaction is reversible and conversion-limited (cap 200).",
+ "entries": [
+  {
+   "id": "C01",
+   "symbol": "k1",
+   "value": 1000,
+   "unit": "M^-1 s^-1",
+   "definition": "1 + KOH -> 2 (irreversible activation); SI unit mL/(mmol s) = L/(mol s)",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k1 1000 mL/(mmol*s)",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 520,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C02",
+   "symbol": "k2",
+   "value": 1,
+   "unit": "M^-1 s^-1",
+   "definition": "2 + iPrOH -> 3 + acetone",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k2 1 mL/(mmol*s)",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 521,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C03",
+   "symbol": "k-2",
+   "value": 0.032,
+   "unit": "M^-1 s^-1",
+   "definition": "reverse of step 2",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k-2 0.032 mL/(mmol*s)",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 522,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C04",
+   "symbol": "k3",
+   "value": 1,
+   "unit": "M^-1 s^-1",
+   "definition": "3 + acetophenone -> 2 + alcohol",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k3 1 mL/(mmol*s)",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 523,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C05",
+   "symbol": "k-3",
+   "value": 0.168,
+   "unit": "M^-1 s^-1",
+   "definition": "reverse of step 3",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k-3 0.168 mL/(mmol*s)",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 524,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C06",
+   "symbol": "k4",
+   "value": 1,
+   "unit": "M^-1 s^-1",
+   "definition": "2 + KOH -> 4 (reservoir formation)",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k4 1 mL/(mmol*s)",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 525,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C07",
+   "symbol": "k-4",
+   "value": 0.1,
+   "unit": "s^-1",
+   "definition": "reservoir 4 -> 2 + KOH",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k-4 0.1 1/s",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 526,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C08",
+   "symbol": "k5",
+   "value": 0.0001,
+   "unit": "s^-1",
+   "definition": "3 -> 5 (first-order deactivation)",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "SI p. 15, Kinetic parameters",
+   "source_type": "SI table",
+   "quote": "k5 0.0001 1/s",
+   "conditions": "Kinetic-model parameter list (COPASI/LSODA), 10000 s",
+   "uncertainty": null,
+   "note": "Chosen to fit; \"do not necessarily represent intrinsic reaction rates\".",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 527,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C09",
+   "symbol": "[acetophenone]0",
+   "value": 0.4,
+   "unit": "M",
+   "definition": "substrate",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "",
+   "source_type": "SI table",
+   "quote": "Acetophenone 0.4",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "unit mmol/mL = M",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 499,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  },
+  {
+   "id": "C10",
+   "symbol": "[KOH]0",
+   "value": 0.02,
+   "unit": "M",
+   "definition": "base",
+   "source": "Hall 2019 SI",
+   "source_file": "Hall2019_ATHDeactivationFlowNMR_SI.txt",
+   "locator": "",
+   "source_type": "SI table",
+   "quote": "KOH 0.02",
+   "conditions": "",
+   "uncertainty": null,
+   "note": "",
+   "convention_note": "",
+   "verified": {
+    "method": "quote in txt",
+    "found": true,
+    "txt_line": 501,
+    "pdf_page_of_txt": 15,
+    "ok": true
+   }
+  }
+ ],
+ "derived": [
+  {
+   "id": "Cd1",
+   "symbol": "K_R = (k4/k-4)[KOH]0",
+   "value": 0.2,
+   "unit": "dimensionless",
+   "formula": "10 M^-1 x 0.02 M",
+   "note": "Shallow reservoir, depth 1.2."
+  },
+  {
+   "id": "Cd2",
+   "symbol": "S0/c0",
+   "value": 200.0,
+   "unit": "dimensionless",
+   "formula": "0.4 M / 2 mM (catalyst 1: 0.002 mmol/mL, from the same SI table)",
+   "note": "Conversion cap 200; reaction reversible so equilibrium conversion also limits TON."
+  }
+ ],
+ "flags": [
+  "Constants are qualitative fit values, not intrinsic (SI says so). Use only for the order-rule demonstration.",
+  "P3: k2 and k-2 are swapped in the SI list. As printed, the model gives 99.98 % equilibrium conversion and [2] ~ 0; with k2 = 0.032, k-2 = 1 it reproduces the authors' Figs. 8b/11a speciation and the 86-87 % equilibrium conversion to reading precision (03_literature_cases/caseC_ath/c1_reproduce.py).",
+  "P3: against 26 hand-read points of Figs. 9-10 the published constants are qualitative (RMSE 13.8 % conversion); a refit of K4, the KOH order n (0.59), k5, k3, k-3 gives 2.2 % / 0.03 mM on those points.",
+  "P3 audit: on 703 colour-digitised points (caseC_ath/c3-c5) every refit is semi-quantitative (RMSE 2.5 % / 0.11 mM, systematic residuals); k5 is not identified (9e-6 to 1e-4 s^-1 across fits). The base effect is close to a pure clock change but the effective clock factor drifts 10-35 % within runs at 5-40 equiv, and the data allow 0-74 % TON loss at 40 equiv: the runs (2 h, equilibrium-capped) do not test TON invariance."
+ ]
+}

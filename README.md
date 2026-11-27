@@ -4,6 +4,10 @@
 
 Small Python package that turns a catalytic network (cycle + reservoirs + dead ends) into the three TON definitions (TON_inf, TON(T), t_half), the exact single-molecule law of the turnover count N, and stochastic (Gillespie) runs. Every closed form from T1–T4 is reproduced through this general engine by the test suite.
 
+## Paper
+
+tonkit computes every number in J. M. Sims, "When Can an Off-Cycle Reservoir Raise a Catalyst's Turnover Number?" (ACS Catalysis, under revision). The input files for every case study and the scripts for every figure and scheme are in [`paper/`](paper/README.md). Release 0.1.0 is archived on Zenodo: https://doi.org/10.5281/zenodo.24593582
+
 ## Install and test
 
 ```bash

@@ -1,0 +1,154 @@
+[
+ {
+  "check": "B factor 2: slope(1/[LCuH] vs t) / kdim(S17); 2 = event, 1 = consumption",
+  "independent": 2.063701993713275,
+  "reported": 2.0,
+  "deviation": 0.03185099685663739,
+  "tolerance": 0.05,
+  "ok": true
+ },
+ {
+  "check": "B DS1 R^2 cyclopentene",
+  "independent": 0.9999061481070624,
+  "reported": 0.9999061481057689,
+  "deviation": 1.2936318682932324e-12,
+  "tolerance": 0.002,
+  "ok": true
+ },
+ {
+  "check": "B DS1 R^2 (cyclopentyl)Bpin",
+  "independent": 0.9999480075062271,
+  "reported": 0.999948007507327,
+  "deviation": 1.100008972798605e-12,
+  "tolerance": 0.002,
+  "ok": true
+ },
+ {
+  "check": "B DS1 R^2 LCu(cyclopentyl)",
+  "independent": 0.9787228166859652,
+  "reported": 0.9787228167268115,
+  "deviation": 4.17342826963818e-11,
+  "tolerance": 0.002,
+  "ok": true
+ },
+ {
+  "check": "B DS1 R^2 LCu(H2Bpin)",
+  "independent": 0.9996174663821847,
+  "reported": 0.9996174663607895,
+  "deviation": 2.1403323557933618e-11,
+  "tolerance": 0.002,
+  "ok": true
+ },
+ {
+  "check": "B S7 TON_inf, no reservoir",
+  "independent": 21.77245913939604,
+  "reported": 21.78938599620263,
+  "deviation": 0.0007768395497486091,
+  "tolerance": 0.005,
+  "ok": true
+ },
+ {
+  "check": "B S7 TON_inf, published reservoir (D = 181)",
+  "independent": 43.82982577439008,
+  "reported": 43.829828691751295,
+  "deviation": 6.656109097225027e-08,
+  "tolerance": 0.005,
+  "ok": true
+ },
+ {
+  "check": "B S7 optimum depth D*",
+  "independent": 40.32606338652614,
+  "reported": 40.36247080471517,
+  "deviation": 0.0009020116326670102,
+  "tolerance": 0.03,
+  "ok": true
+ },
+ {
+  "check": "B S7 gain at D* (max gain)",
+  "independent": 4.017582767190191,
+  "reported": 4.014462784088148,
+  "deviation": 0.0007771857082370381,
+  "tolerance": 0.005,
+  "ok": true
+ },
+ {
+  "check": "B S7 crossover loading (mM)",
+  "independent": 2.3258008647252897,
+  "reported": 2.3267402590571273,
+  "deviation": 0.00040373837525742307,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ {
+  "check": "C printed k2,k-2: final conversion (rebuild said 0.9998)",
+  "independent": 0.9998234607715676,
+  "reported": 0.99982,
+  "deviation": 3.461394618486935e-06,
+  "tolerance": 0.001,
+  "ok": true
+ },
+ {
+  "check": "C swapped k2,k-2: final conversion (Fig. 11b ~0.86-0.87)",
+  "independent": 0.8699408687058681,
+  "reported": 0.8699,
+  "deviation": 4.6980924092387966e-05,
+  "tolerance": 0.002,
+  "ok": true
+ },
+ {
+  "check": "C swapped: [2] 1 min after AP, mM (Fig. 11a 0.85)",
+  "independent": 0.8566365832952685,
+  "reported": 0.8566,
+  "deviation": 4.2707559267496364e-05,
+  "tolerance": 0.005,
+  "ok": true
+ },
+ {
+  "check": "C swapped: [3] 1 min after AP, mM (Fig. 11a 0.88)",
+  "independent": 0.8699258578077731,
+  "reported": 0.8699,
+  "deviation": 2.9725034800698324e-05,
+  "tolerance": 0.005,
+  "ok": true
+ },
+ {
+  "check": "C swapped: [5] 150 min after AP, mM (Fig. 11a 0.80)",
+  "independent": 0.782515554565645,
+  "reported": 0.7825,
+  "deviation": 1.9878039162923855e-05,
+  "tolerance": 0.005,
+  "ok": true
+ },
+ {
+  "check": "C no-go: TON with adduct / without (Ru 20 uM, 78 mM KOH)",
+  "independent": 1.0001742433891492,
+  "reported": 1.0,
+  "deviation": 0.0001742433891491757,
+  "tolerance": 0.001,
+  "ok": true
+ },
+ {
+  "check": "F tau1 = kP/kd1",
+  "independent": 30651.763764051557,
+  "reported": 30651.763764051495,
+  "deviation": 1.9984014443252818e-15,
+  "tolerance": 0.0001,
+  "ok": true
+ },
+ {
+  "check": "F c* (M)",
+  "independent": 1.1154934640793947e-06,
+  "reported": 1.1154934640793909e-06,
+  "deviation": 3.3306690738754696e-15,
+  "tolerance": 0.0001,
+  "ok": true
+ },
+ {
+  "check": "A integrated bimolecular share, 100 nM, 1 mM H2O2 (Ma: 16.4 %)",
+  "independent": 0.1619763307559099,
+  "reported": 0.164,
+  "deviation": 0.002023669244090115,
+  "tolerance": 0.02,
+  "ok": true
+ }
+]

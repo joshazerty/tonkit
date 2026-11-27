@@ -1,0 +1,30 @@
+{
+ "nominal": {
+  "ppm50": 50.0,
+  "ppm1": 1.0,
+  "u50": 8.964642395509625,
+  "gain_D10_at_50ppm": 2.783728739751655,
+  "gain_D100_at_50ppm": 3.734304205031035,
+  "ceiling_50ppm": 3.8992929381362327
+ },
+ "exact": {
+  "ppm50": 52.439071314867356,
+  "ppm1": 1.0104259163655136,
+  "u50": 8.735307657599405,
+  "gain_D10_at_50ppm": 2.7587485933968052,
+  "gain_D100_at_50ppm": 3.6799311335199296,
+  "ceiling_50ppm": 3.8384146697214847
+ },
+ "nG_C1_charge_50ppm_umol": 0.020447806972702178,
+ "nG_C1_MW": 684.67,
+ "confirmed": [
+  "Table S1 TONs",
+  "200 mM styrene, C6H6, 50 C, 24 h, GC-FID",
+  "ppm = mol Ru / mol styrene",
+  "TON per styrene (from the 98 % cap fraction of nG at 50 ppm)"
+ ],
+ "not_checkable": [
+  "time courses / whether the 1-ppm run had ended at 24 h"
+ ],
+ "relative_change_gain_D10": -0.00897362806876012
+}

@@ -1,0 +1,37 @@
+1. local loading slope s = d ln TON_inf/d ln c0 (mixed order, D = 1); c* = kd1/kd2 = 1e-4 M
+   c0 = 1e-06 (u =    0.01): s ODE -0.0050, closed form -0.0050
+   c0 = 1e-05 (u =     0.1): s ODE -0.0462, closed form -0.0462
+   c0 = 1e-04 (u =       1): s ODE -0.2787, closed form -0.2787
+   c0 = 1e-03 (u =      10): s ODE -0.6209, closed form -0.6209
+   c0 = 1e-02 (u =     100): s ODE -0.7855, closed form -0.7855
+   dimeric resting state (K_dim 1e5 M-1, kd1 -> 0): s at c0 = 1e-1 M: -0.523 (limit -1/2)
+   bimetallic turnover (n_p = 2, n_d = 1): s = +1.0000 (rule +1)
+
+2. dilution test: G(D) from two loadings vs reservoir ODE at c0 = 1e-3 M
+   D =     2: TON(c0/D)/TON(c0) = 1.49444;  reservoir gain (ODE) = 1.49444
+   D =    10: TON(c0/D)/TON(c0) = 2.89065;  reservoir gain (ODE) = 2.89065
+   D =   100: TON(c0/D)/TON(c0) = 3.97474;  reservoir gain (ODE) = 3.97474
+
+3. conversion bias, first-order deactivation, closed batch (A + S -> B, B -> A + P)
+   deactivation from A (competes with substrate binding; eps = kdA/(k1 S)):
+     final conversion 0.050: apparent slope ODE -0.0254, formula -0.0254 (true n_d - n_p = 0)
+     final conversion 0.200: apparent slope ODE -0.1074, formula -0.1074 (true n_d - n_p = 0)
+     final conversion 0.500: apparent slope ODE -0.3069, formula -0.3069 (true n_d - n_p = 0)
+     final conversion 0.800: apparent slope ODE -0.5976, formula -0.5976 (true n_d - n_p = 0)
+     final conversion 0.950: apparent slope ODE -0.8423, formula -0.8423 (true n_d - n_p = 0)
+   deactivation from B (eps = kdB/k2, independent of S): no bias until the substrate cap
+     c0 = 1e-05: conversion 0.100, apparent slope -0.0000
+     c0 = 5e-05: conversion 0.500, apparent slope +0.0000
+     c0 = 9e-05: conversion 0.900, apparent slope +0.0000
+
+4. fixed-horizon TON(T)
+   first order: s_T = +1.24e-11 (exactly 0)
+   pure 2nd order, beta = 1: s_T ODE -0.2787, closed form -0.2787
+   pure 2nd order, beta = 10: s_T ODE -0.6209, closed form -0.6209
+   pure 2nd order, beta = 1000: s_T ODE -0.8554, closed form -0.8554
+
+5. secant inversion (mixed order): TON(c_hi)/TON(c_lo) with r = c_hi/c_lo gives u_lo = c_lo/c*
+   Nascimento & Fogg 2019, nG(C1), 1 vs 50 ppm: secant slope -0.371; u(1 ppm) = 0.249 -> c* ~ 4.0 ppm; at 50 ppm rho = 12.45, max reservoir gain rho/ln(1+rho) = 4.79
+   CAUTION: valid only if both runs are catalyst-limited; TON 6500 at 50 ppm is ~33 % conversion (per styrene) and nG's 19 600 at 50 ppm ~98 %: check TON definition and conversions in P3.
+
+Worst deviation (absolute in slopes, relative in gains): 2.3e-07

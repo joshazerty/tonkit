@@ -1,0 +1,5 @@
+TON_inf (ODE) 316.2278  closed form 316.2278
+loading slope s = -0.5000
+D =   3: reservoir gain 1.0000; dilution test predicts 1.732
+D =  10: reservoir gain 1.0000; dilution test predicts 3.162
+D = 100: reservoir gain 1.0000; dilution test predicts 10.000

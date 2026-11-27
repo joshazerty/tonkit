@@ -1,0 +1,35 @@
+(i)+(a)  turnover from M, death from L-deficient M'
+   [L] = 1e-04 M: TON =        100;  d ln TON/d ln[L] = +1.0000  (rule +1.0000)
+   [L] = 1e-03 M: TON =       1000;  d ln TON/d ln[L] = +1.0000  (rule +1.0000)
+   [L] = 1e-02 M: TON =      1e+04;  d ln TON/d ln[L] = +1.0000  (rule +1.0000)
+   [L] = 1e-01 M: TON =      1e+05;  d ln TON/d ln[L] = +1.0000  (rule +1.0000)
+(i)+(b)  turnover and death both from M (adduct only costs time)
+   [L] = 1e-04 M: TON =      1e+04;  d ln TON/d ln[L] = +0.0000  (rule +0.0000)
+   [L] = 1e-03 M: TON =      1e+04;  d ln TON/d ln[L] = +0.0000  (rule +0.0000)
+   [L] = 1e-02 M: TON =      1e+04;  d ln TON/d ln[L] = +0.0000  (rule +0.0000)
+   [L] = 1e-01 M: TON =      1e+04;  d ln TON/d ln[L] = -0.0000  (rule +0.0000)
+(ii)+(a) turnover and death both from M' (M, MLp are reservoirs)
+   [L] = 1e-04 M: TON =        100;  d ln TON/d ln[L] = -0.0000  (rule +0.0000)
+   [L] = 1e-03 M: TON =        100;  d ln TON/d ln[L] = +0.0000  (rule +0.0000)
+   [L] = 1e-02 M: TON =        100;  d ln TON/d ln[L] = -0.0000  (rule +0.0000)
+   [L] = 1e-01 M: TON =        100;  d ln TON/d ln[L] = -0.0000  (rule +0.0000)
+(i)+(c)  L-promoted death M + L -> D
+   [L] = 1e-04 M: TON =      1e+06;  d ln TON/d ln[L] = -1.0000  (rule -1.0000)
+   [L] = 1e-03 M: TON =      1e+05;  d ln TON/d ln[L] = -1.0000  (rule -1.0000)
+   [L] = 1e-02 M: TON =      1e+04;  d ln TON/d ln[L] = -1.0000  (rule -1.0000)
+   [L] = 1e-01 M: TON =       1000;  d ln TON/d ln[L] = -1.0000  (rule -1.0000)
+(i)+(a)+(b) two channels: weighted slope
+   [L] = 1e-04 M: TON =      99.01;  d ln TON/d ln[L] = +0.9901  (rule +0.9901)
+   [L] = 1e-03 M: TON =      909.1;  d ln TON/d ln[L] = +0.9091  (rule +0.9091)
+   [L] = 1e-02 M: TON =       5000;  d ln TON/d ln[L] = +0.5000  (rule +0.5000)
+   [L] = 1e-01 M: TON =       9091;  d ln TON/d ln[L] = +0.0909  (rule +0.0909)
+Linear case (i)+(a): TON independent of the parking adduct (K_add 0 vs 1e2 M-1 at [L] = 1e-2 M):
+   TON with adduct 10000, without 10000
+
+Nonlinear (ii)+(a1+a2): turnover and mixed-order death from M'; M and MLp park catalyst
+   [L] = 1e-04: D =      2.01; TON ODE     17.11 vs closed form     17.11 (+1.5e-04); slope +0.448 = (n_d - n_p)_eff 0.883 x d ln D/d ln[L] 0.507 -> +0.448
+   [L] = 1e-03: D =        12; TON ODE     80.72 vs closed form     80.72 (+1.0e-05); slope +0.851 = (n_d - n_p)_eff 0.852 x d ln D/d ln[L] 1.000 -> +0.852
+   [L] = 1e-02: D =       201; TON ODE     789.3 vs closed form     789.3 (+1.2e-07); slope +1.120 = (n_d - n_p)_eff 0.750 x d ln D/d ln[L] 1.493 -> +1.120
+   [L] = 1e-01: D =   1.1e+04; TON ODE      7113 vs closed form      7113 (+5.4e-10); slope +0.503 = (n_d - n_p)_eff 0.264 x d ln D/d ln[L] 1.909 -> +0.503
+
+Worst deviation (slopes: absolute; nonlinear TON: relative): 1.5e-04

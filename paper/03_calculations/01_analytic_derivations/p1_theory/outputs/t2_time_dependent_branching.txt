@@ -1,0 +1,28 @@
+Part 1 - closed batch, finite substrate (TON_inf at S0 alone would be 833)
+  c0 = 2e-05 M: predicted P_inf = 1.554201e-02 (conversion 0.155)
+     ODE P_inf(K_R=0) = 1.553935e-02 (QSS prediction error -1.7e-04, c0/S0 = 2e-04)
+     37 reservoir variants: max |P_inf/P_inf(K_R=0) - 1| = 1.10e-03;  max |P_inf/P_pred - 1| = 9.30e-04
+  c0 = 7e-05 M: predicted P_inf = 4.559970e-02 (conversion 0.456)
+     ODE P_inf(K_R=0) = 4.559148e-02 (QSS prediction error -1.8e-04, c0/S0 = 7e-04)
+     37 reservoir variants: max |P_inf/P_inf(K_R=0) - 1| = 1.38e-03;  max |P_inf/P_pred - 1| = 1.20e-03
+  c0 = 3e-04 M: predicted P_inf = 9.399163e-02 (conversion 0.940)
+     ODE P_inf(K_R=0) = 9.397306e-02 (QSS prediction error -2.0e-04, c0/S0 = 3e-03)
+     37 reservoir variants: max |P_inf/P_inf(K_R=0) - 1| = 3.15e-03;  max |P_inf/P_pred - 1| = 2.96e-03
+  product inhibition (B + P <-> BP, K_P = 1e4 M-1):
+     c0 2e-05, K_R   0.0: P_inf/P_pred - 1 = -1.71e-04, t50 = 2.33e+04 s
+     c0 2e-05, K_R  10.0: P_inf/P_pred - 1 = -1.71e-04, t50 = 2.86e+04 s
+     c0 7e-05, K_R   0.0: P_inf/P_pred - 1 = -1.80e-04, t50 = 5.31e+04 s
+     c0 7e-05, K_R  10.0: P_inf/P_pred - 1 = -1.80e-04, t50 = 5.75e+04 s
+     c0 3e-04, K_R   0.0: P_inf/P_pred - 1 = -1.98e-04, t50 = 4.33e+04 s
+     c0 3e-04, K_R  10.0: P_inf/P_pred - 1 = -1.98e-04, t50 = 4.53e+04 s
+
+Part 2 - external clock: S decays with ks (catalyst-limited: c0 tiny)
+  ks = 1e-06 s-1 (TON at ks=0: 1000) -> K_R=0: ODE 999.0, quad 999.0, Psi 999.0, 1st-order 999.0; K_R=10: ODE 989.2, quad 989.2, Psi 989.2, 1st-order 989.0; K_R=100: ODE 914.9, quad 914.9, Psi 914.9, 1st-order 899.0
+  ks = 1e-05 s-1 (TON at ks=0: 1000) -> K_R=0: ODE 990.1, quad 990.1, Psi 990.1, 1st-order 989.9; K_R=10: ODE 908.5, quad 908.5, Psi 908.5, 1st-order 889.9; K_R=100: ODE 594.5, quad 594.4, Psi 594.4, 1st-order -10.1
+  ks = 1e-04 s-1 (TON at ks=0: 1000) -> K_R=0: ODE 914.9, quad 914.9, Psi 914.9, 1st-order 899.0; K_R=10: ODE 577.7, quad 577.6, Psi 577.7, 1st-order -101.0; K_R=100: ODE 200.6, quad 200.2, Psi 200.2, 1st-order -9101.0
+
+Part 3 - poison made at constant rate g, kills free catalyst: TON(D) = TON(1)/sqrt(D)
+  K_R =    0: ODE TON = 39.6333; closed form TON(1)/sqrt(1+K_R) = 39.6333 (-1.9e-10)
+  K_R =    3: ODE TON = 19.8168; closed form TON(1)/sqrt(1+K_R) = 19.8166 (+6.3e-06)
+  K_R =   15: ODE TON = 9.9084; closed form TON(1)/sqrt(1+K_R) = 9.9083 (+3.9e-06)
+  K_R =   99: ODE TON = 3.9633; closed form TON(1)/sqrt(1+K_R) = 3.9633 (+1.7e-06)

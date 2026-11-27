@@ -1,0 +1,62 @@
+[
+ {
+  "name": "Figure S1",
+  "file": "si/figS1_nogo_stochastic.pdf",
+  "caption": "Figure S1. Stochastic checks of the no-go theorem. (a) Distribution of the number of turnovers N before death for first-order deactivation (5 × 10⁵ molecules per run): no reservoir, reservoirs with K_R = 6, and reservoirs with a time-dependent k_on, against the exact law (every sixth n shown). (b) Lifetime survival in the same runs: the reservoirs stretch the lifetime about sixfold (mean 33 → 199) without changing N. (c) Mean N for three placements of death and reservoir in a two-state cycle, K_R = 0–1000 (2 × 10⁵ molecules each, ± 2 SE): all equal to the exact 99.01. (d) Agent simulations with all catalyst molecules in one vessel (2 × 10⁴ molecules, ± 2 run-to-run SE) against the kinetic model: first-order death (TON 10⁴ at every depth) and second-order death (ρ = 30, TON 1145 → 8746 as K_R goes 0 → 100) agree within 2 %."
+ },
+ {
+  "name": "Figure S2",
+  "file": "si/figS2_time_dependent_branching.pdf",
+  "caption": "Figure S2. First-order death in a closed batch and under an external clock. (a) Largest change in final product caused by any of 37 reservoir variants, at three final conversions; it scales with c0/S0 (squares), the substrate consumed per catalyst while the reservoir fills. (b) With a death rate that grows in time (λ, a clock independent of the catalyst), TON relative to its value without the clock is the universal function Ψ(z) = (1/z) e^(1/z) E1(1/z) of z = λDτ0 (points: kinetic model with K_R = 0, 10 and 100 at three clock rates). (c) A poison formed at a constant rate that kills free catalyst: TON falls as D^−1/2 (kinetic model at K_R = 0, 3, 15, 99; line, closed form)."
+ },
+ {
+  "name": "Figure S3",
+  "file": "si/figS3_order_rule_variants.pdf",
+  "caption": "Figure S3. Variants of the order rule (lines, closed forms; points, full kinetic model). (a) Mixed first- and second-order death: the gain saturates at ρ/ln(1 + ρ) (dotted), with ρ = k_d2 f_X c0/k_d1 the ratio of second- to first-order death at the start. (b) A reservoir that decomposes itself (rate constant k_dR, in units of the first-order death rate of the free catalyst k̃_d1) at ρ = 10: the gain has a maximum and turns into a loss. (c) Cross-deactivation between the reservoir and the deactivating state (R + X → dead, rate constant k_x) at ρ = 10³: the reservoir helps only while k_x is below k_d2 f_X/2 (labels: k_x relative to this threshold)."
+ },
+ {
+  "name": "Figure S4",
+  "file": "si/figS4_optimum_details.pdf",
+  "caption": "Figure S4. The optimal reservoir at a fixed horizon T for second-order death. (a) Optimal depth against β = k_d2 c0 T: D* = 0.505√β above β = 3.92, no reservoir below. (b) Efficiency (TON(T) relative to the ideal-dosing bound) of a batch, the fast reservoir at D*, the best slow release and constant addition; points, kinetic model. (c) Added first-order death (γ = k_d1 T) at β = 10⁴ leaves the efficiency at D* near 0.80. (d) Slow release from a fully dormant start (k_on = 0): the efficiency peaks at k_off T = 2.56 (0.902 at large β); squares, kinetic model. (e) Time to reach a target amount of product: a reservoir at D* is slower than a batch below Y k_d2/k_P = 1.59 and faster above it. (f) Best TON(T) at β = 100 against the exchange rate for three start states."
+ },
+ {
+  "name": "Figure S5",
+  "file": "si/figS5_attachment_profiles.pdf",
+  "caption": "Figure S5. Where the reservoir sits, and energetic-span profiles. (a) Two-state cycle at ρ = 10³: the gain depends on which state carries the reservoir (B, the populated state, against A), not on which state dies (lines, closed form D = 1 + K_R θ_a; points, kinetic model). (b) Energetic-span profile with a reservoir below the TOF-determining intermediate: TOF × D, the first-order-only TON∞ and the half-life divided by D are all independent of depth (ratios 1 to within 2 × 10⁻⁶). (c) Optimal reservoir free energy against the barrier of the bimolecular deactivation 2 I2 → dead dimer at a fixed horizon: kinetic model against the prediction from D* = 0.505√β. (d) TON(T) gain at the optimum."
+ },
+ {
+  "name": "Figure S6",
+  "file": "si/figS6_additives_ton_control.pdf",
+  "caption": "Figure S6. Additives and the degree of TON control. (a) Ligand ladder B0 ⇌ B1 (K1[L]) with mixed-order death: TON∞ against the additive for the four combinations of the state that turns over and the state that dies; the sign of Δn_L sets the direction, and the second-order term adds a reservoir (parking) effect, so that even at Δn_L = 0 the additive can raise TON. (b) Degree of TON control X_TON of each state of the energetic-span profile: with first-order death only, intermediates have none (only TS23 and the deactivation TS); with mixed-order death the populated intermediate I2 and the dimerisation TS acquire it."
+ },
+ {
+  "name": "Figure S7",
+  "file": "si/figS7_loading_slopes.pdf",
+  "caption": "Figure S7. Three ways to measure TON against loading (two-state cycle, k_d1 = 10⁻⁵ s⁻¹, k_d2 = 10³ M⁻¹ s⁻¹, no reservoir). (a) TON∞ at constant substrate, TON at a fixed horizon T = 10⁴ s, and TON with a finite substrate S0 = 0.1 M (dotted, the cap S0/c0). (b) The corresponding slopes s = d ln TON/d ln c0: TON(T) is flattened by the horizon at low loading, where the catalyst outlives T; with S0 = 0.1 M the cap is never approached and TON_cap follows TON∞."
+ },
+ {
+  "name": "Figure S8",
+  "file": "si/figS8_caseB_reproduction.pdf",
+  "caption": "Figure S8. Case B: the published kinetic model of ref [Ryan 2026] (lines; constants of Tables S7–S11) against the raw cyclopentene time courses (points; Tables S25–S29), datasets 1–5. Top, alkene and product; bottom, the HBpin adduct L*Cu(H2Bpin) (the reservoir) and L*Cu(cyclopentyl). Every species is reproduced with R² ≥ 0.97 (numbers file)."
+ },
+ {
+  "name": "Figure S9",
+  "file": "si/figS9_caseB_other_fits.pdf",
+  "caption": "Figure S9. Case B: the remaining fits. (a) Decay of L*CuH at 230 K (Table S38) as 1/[L*CuH] against time: the slopes (0.251–0.257 M⁻¹ s⁻¹) are twice the tabulated k_dim (0.125, Table S17), which fixes the consumption convention used here. (b) Decay of the HBpin adduct (Table S33; three datasets) with the published constants of Table S14. (c) trans-3-Hexene (Table S30, constants of Table S12). (d) Racemic and enantiopure ligand (Tables S31, S32): the printed constants of Table S13 (dashed) give R² of 0.89 and 0.79 against the product; a refit with the drawn network (solid) gives R² > 0.9997."
+ },
+ {
+  "name": "Figure S10",
+  "file": "si/figS10_caseB_trends_sets.pdf",
+  "caption": "Figure S10. Case B: trends and constant sets. (a) Ratio of unimolecular to bimolecular flux from the model against the contour values of Fig. 9B of ref [Ryan 2026]: the published contour is the ratio at t = 0, after the pre-equilibrium; integrated over the run the ratio is two to seven times larger. (b) Insertion barriers from the model against Fig. 11B for two ligands. (c) R² of each constant set against all five datasets: the five per-dataset tables (S7–S11), the consensus set (S1) and a global refit; the spread defines the bands in Fig. 7."
+ },
+ {
+  "name": "Figure S11",
+  "file": "si/figS11_caseC_fits.pdf",
+  "caption": "Figure S11. Case C: Noyori ATH with 1–40 equiv KOH (data of ref [Hall 2019], FlowNMR). (a) Conversion and (b) Ru hydride 3 against time, with the best model by AIC (M1, slow-exchange reservoir; solid) and the fast pure reservoir (M0, dashed): RMSE 2.5 % conversion and 0.11 mM. (c) Profile of the fit against the catalyst-limited TON at 40 equiv relative to 1 equiv, for two deactivation routes: losses beyond about three quarters of the TON (ratio below 0.26) are excluded at Δχ²/s² > 4. (d) RMSE and ΔAIC of the five models."
+ },
+ {
+  "name": "Figure S12",
+  "file": "si/figS12_cases_E_A.pdf",
+  "caption": "Figure S12. Cases E and A. (a) Pd-GPhos C–N coupling: product against time at 0.9 and 0.45 mol % Pd (points, ref [Raguram 2024]) with the published models M2 and M9; both overshoot the 0.9 mol % plateau (0.349 against 0.316 M). (b) A reservoir on the Pd resting state under the base-made poison clock: TON relative to D = 1 follows D^−1/2 at trace Pd and falls faster when the 3.2 mM Pd consumes the poison. (c) Fe-TAML: share of catalyst death that is bimolecular, at 10 and 100 nM catalyst, instantaneous at the start and integrated over the run; 16.4 % is the value reported in ref [Ma 2024]. With at most 30 % of death bimolecular, the reservoir ceiling ρ/ln(1 + ρ) is 1.02–1.19 at 10–100 nM."
+ }
+]

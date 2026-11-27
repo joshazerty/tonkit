@@ -1,0 +1,13 @@
+1. Exact jump-chain distribution of N
+   max |P0(n) - PR(n)| = 6.94e-18;  sum P = 0.999999982174
+   <N> = 21.978014 (no reservoir) vs 21.978014 (reservoirs)
+   dead-end split: {'R1': np.float64(0.0), 'R2': np.float64(0.0), 'R3': np.float64(0.0), 'D1': np.float64(0.5604395604395608), 'D2': np.float64(0.4395604395604397)}  vs  {'D1': np.float64(0.5604395604395634), 'D2': np.float64(0.43956043956044194)}
+   <tau>: no reservoir 33.1868; with reservoirs 198.6813; corollary tau0 + K1*T_C + K_B*T_B = 198.6813
+   time in C+R1 / time in C (no res) = 7.0000 (1+K1 = 7.0)
+2. Gillespie, constant reservoir rates (2e5 molecules each)
+  N distribution: mean 21.938 vs 22.002; sd 22.455 vs 22.558; chi2 p = 0.949 (dof 168); KS p = 0.925
+   D2 fraction 0.4388 vs 0.4402 (exact 0.4396)
+   mean lifetime 33.133 vs 198.982 (exact 33.187, 198.681)
+3. Gillespie, time-dependent entry rate k_on(t) = 3(1 + sin(t/3))  (thinning)
+  N distribution: mean 21.938 vs 21.959; sd 22.455 vs 22.428; chi2 p = 0.669 (dof 168); KS p = 0.269
+   D2 fraction 0.4406;  mean lifetime 144.271
